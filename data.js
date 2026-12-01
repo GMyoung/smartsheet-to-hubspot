@@ -2287,7 +2287,7 @@ window.DATA = {
    ],
    "was": "Injury type typed freely (MVA, WC, Fall, Back Pain ...).",
    "where": "Hospital EMR tab, ED Visit card: Incident Type, Injured Body Parts, Other Injury Notes",
-   "how": "Two picks instead of one free text. Incident Type says what happened (Motor Vehicle Accident, Slip and Fall, Dog Bite, Work Injury, Other). Injured Body Parts says what hurts (several can be picked). Anything else goes in Other Injury Notes. Whether it is a WC or PI case is Case Type (part 4).",
+   "how": "Two picks instead of one free text. Incident Type says what happened (Motor Vehicle Accident, Slip and Fall, Animal Bite, Work Injury, Other). Injured Body Parts says what hurts (several can be picked). Anything else goes in Other Injury Notes. Whether it is a WC or PI case is Case Type (part 4).",
    "kind": "One pick from a list",
    "steps": [
     {
