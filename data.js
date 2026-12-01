@@ -4434,7 +4434,7 @@ window.DATA = {
    ],
    "was": "Date we referred the patient.",
    "where": "Patient Attorney tab: Attorney Status = Referred to Attorney, Referred to Attorney Date",
-   "how": "Change the status to Referred to Attorney and enter the date. One date field replaces the two columns.",
+   "how": "Add the firm with + Add Attorney, Role Referred To (Pending Sign-up): the status becomes Referred to Attorney and the date is today, by themselves. One date field replaces the two columns.",
    "kind": "Same fact, one field",
    "steps": [
     {
@@ -4485,7 +4485,7 @@ window.DATA = {
    ],
    "was": "The network firm we referred to.",
    "where": "Patient Attorney tab, Attorneys card: + Add Attorney",
-   "how": "Add the attorney as Current Patient Attorney and pick the Law Firm from the list (type part of the name; a new firm is saved as a company).",
+   "how": "Add the firm with the Role Referred To (Pending Sign-up) and pick the Law Firm from the list (type part of the name; a new firm is saved as a company). When the patient signs, enter Attorney Signed Date: the firm becomes the Current Patient Attorney by itself.",
    "kind": "An entry in a card",
    "steps": [
     {
