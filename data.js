@@ -1411,8 +1411,8 @@ window.DATA = {
     {
      "screen": "new-patient",
      "rect": [
-      532,
-      197,
+      712,
+      152,
       170,
       53
      ],
@@ -1474,7 +1474,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      197,
+      152,
       170,
       53
      ],
@@ -1536,7 +1536,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      338,
+      293,
       256,
       53
      ],
@@ -1609,7 +1609,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      408,
+      363,
       97,
       53
      ],
@@ -1631,7 +1631,7 @@ window.DATA = {
    ],
    "was": "Phone, often with a guardian or emergency number in the same cell.",
    "where": "New ICT Patient page: Phone Number. Patient Demographics tab: Secondary Phone Number",
-   "how": "Phone Number is the patient's mobile, the number we call. A home or work number goes in Secondary Phone Number; a guardian's or relative's number goes with that person (next row).",
+   "how": "Phone Number is the patient's mobile, the number we call. A home or work number goes in Secondary Phone Number (on the New ICT Patient page click + Add Phone); a guardian's or relative's number goes with that person (next row).",
    "kind": "Same fact, one field",
    "steps": [
     {
@@ -1671,11 +1671,11 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      267,
-      170,
+      222,
+      278,
       53
      ],
-     "text": "For a new patient you type it first, on the New ICT Patient page: Phone Number.",
+     "text": "For a new patient you type it first, on the New ICT Patient page: Phone Number, and + Add Phone for a second number.",
      "kind": "create"
     }
    ]
@@ -1693,7 +1693,7 @@ window.DATA = {
    ],
    "was": "Other contacts: name, relationship, phone.",
    "where": "Patient Demographics tab: Emergency Contacts, Parent / Guardian",
-   "how": "One contact per entry: name, relationship, phone. Two emergency contacts are shown; + Add Emergency Contact adds up to five.",
+   "how": "One contact per entry: name, relationship, phone. The New ICT Patient page has one emergency contact and + Add Emergency Contact for more. On the Patient Demographics tab two are shown; + Add Emergency Contact adds up to five.",
    "kind": "An entry in a card",
    "steps": [
     {
@@ -1897,7 +1897,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      478,
+      433,
       170,
       53
      ],
@@ -1959,7 +1959,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       532,
-      478,
+      433,
       170,
       53
      ],
@@ -2019,7 +2019,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       459,
-      408,
+      363,
       170,
       53
      ],
@@ -2216,7 +2216,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      549,
+      504,
       190,
       53
      ],
@@ -2749,7 +2749,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      549,
+      504,
       190,
       53
      ],
@@ -5890,7 +5890,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      143,
+      97,
       150,
       34
      ],
@@ -5902,19 +5902,19 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      197,
-      350,
+      152,
+      530,
       53
      ],
      "text": "Type the First Name and the Last Name. Both are required.",
      "kind": "type",
-     "help": ""
+     "help": "A middle initial goes in MI, the box between them, not after the first name."
     },
     {
      "screen": "new-patient",
      "rect": [
       352,
-      267,
+      222,
       170,
       53
      ],
@@ -5925,8 +5925,20 @@ window.DATA = {
     {
      "screen": "new-patient",
      "rect": [
+      532,
+      246,
+      97,
+      28
+     ],
+     "text": "A second number? Click + Add Phone and type it in Secondary Phone Number.",
+     "kind": "click",
+     "help": "Phone Number is the mobile, the number we call. A home or work number goes in Secondary Phone Number."
+    },
+    {
+     "screen": "new-patient",
+     "rect": [
       352,
-      338,
+      293,
       256,
       53
      ],
@@ -5938,7 +5950,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      408,
+      363,
       276,
       53
      ],
@@ -5950,7 +5962,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      478,
+      433,
       350,
       53
      ],
@@ -5962,7 +5974,7 @@ window.DATA = {
      "screen": "new-patient",
      "rect": [
       352,
-      549,
+      504,
       190,
       53
      ],
@@ -5974,7 +5986,7 @@ window.DATA = {
      "screen": "new-patient-bottom",
      "rect": [
       352,
-      340,
+      255,
       712,
       300
      ],
@@ -5986,7 +5998,19 @@ window.DATA = {
      "screen": "new-patient-bottom",
      "rect": [
       352,
-      677,
+      561,
+      170,
+      32
+     ],
+     "text": "More than one emergency contact? Click + Add Emergency Contact. Each click opens one more.",
+     "kind": "click",
+     "help": "Up to five. Nothing is saved before Create ICT Patient."
+    },
+    {
+     "screen": "new-patient-bottom",
+     "rect": [
+      352,
+      631,
       144,
       34
      ],
