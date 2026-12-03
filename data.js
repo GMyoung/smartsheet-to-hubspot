@@ -4156,7 +4156,7 @@ window.DATA = {
    ],
    "was": "Tick: the third-party insurance is confirmed.",
    "where": "Insurance card: Verify on the policy",
-   "how": "Call the carrier, then click Verify on that policy and pick the Verification Method and the Result. The policy shows a green Verified tag; who verified and when are recorded by the system. What the patient says is not a verification. On boards the field TPL Confirmed says Yes with the payer named once a verified policy has its claim number (or the attorney is verified).",
+   "how": "Call the carrier, then click Verify on that policy and pick the Verification Method and the Result. The policy shows a green Verified tag; who verified and when are recorded by the system. What the patient says is not a verification. On boards the field Payer Confirmed says Yes with the payer named once a verified policy has its claim number (or the attorney is verified).",
    "kind": "An entry in a card",
    "steps": [
     {
