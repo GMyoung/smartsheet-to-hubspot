@@ -1400,10 +1400,10 @@ window.DATA = {
     {
      "screen": "demographics-3",
      "rect": [
-      555,
-      449,
-      611,
-      231
+      537,
+      525,
+      628,
+      200
      ],
      "text": "Here it is: Parent / Guardian (for a patient under 18).",
      "kind": "field"
@@ -1721,10 +1721,10 @@ window.DATA = {
     {
      "screen": "demographics-3",
      "rect": [
-      555,
-      227,
-      611,
-      201
+      537,
+      326,
+      628,
+      180
      ],
      "text": "Here it is: Emergency Contacts.",
      "kind": "field"
@@ -1732,10 +1732,10 @@ window.DATA = {
     {
      "screen": "demographics-3",
      "rect": [
-      555,
-      449,
-      611,
-      231
+      537,
+      525,
+      628,
+      200
      ],
      "text": "Here it is: Parent / Guardian.",
      "kind": "field"
@@ -1885,9 +1885,9 @@ window.DATA = {
     {
      "screen": "ed-notes",
      "rect": [
-      571,
-      630,
-      190,
+      546,
+      620,
+      150,
       38
      ],
      "text": "Here it is: MRN.",
@@ -1947,9 +1947,9 @@ window.DATA = {
     {
      "screen": "ed-notes",
      "rect": [
-      772,
-      630,
-      190,
+      702,
+      620,
+      150,
       38
      ],
      "text": "Here it is: Hospital Account Number.",
@@ -2415,10 +2415,10 @@ window.DATA = {
     {
      "screen": "ed-notes",
      "rect": [
-      554,
-      245,
-      612,
-      312
+      537,
+      148,
+      628,
+      256
      ],
      "text": "Here it is: What the hospital wrote: ED Visit Notes.",
      "kind": "field"
@@ -2649,7 +2649,7 @@ window.DATA = {
    "nm": [],
    "was": "Link to the SharePoint folder.",
    "where": "Files on the patient; All Files on the Overview tab",
-   "how": "A file is added where it belongs: under its attorney, under its insurance policy, Police / Crash Report and Case Files at the top of the Insurance card, lien files on the Lien and Collection tab. All Files lists them all. There is no field for a SharePoint link.",
+   "how": "A file is added where it belongs: under its attorney, under its insurance policy, Police / Crash Report and Case Files at the top of the Insurance card, X-ray and CT reports in Imaging Reports on the Hospital EMR tab, lien files on the Lien and Collection tab. All Files lists them all. There is no field for a SharePoint link.",
    "kind": "Done in another place",
    "steps": [
     {
@@ -2721,12 +2721,23 @@ window.DATA = {
     {
      "screen": "ed-notes",
      "rect": [
-      576,
-      464,
+      554,
+      322,
       300,
       52
      ],
      "text": "Here it is: A file of an ED Visit note: + Add file under that note.",
+     "kind": "field"
+    },
+    {
+     "screen": "ed-notes",
+     "rect": [
+      537,
+      423,
+      628,
+      130
+     ],
+     "text": "Here it is: X-ray and CT reports: Imaging Reports (X-ray, CT).",
      "kind": "field"
     }
    ]
@@ -5672,7 +5683,7 @@ window.DATA = {
    ],
    "was": "Tick: the account is closed.",
    "where": "Hospital EMR Tracker: Hospital Account Closed Date, BI Removed Date",
-   "how": "Set by the Close Account button with your name and the date. Then take our billing indicator off in the hospital EMR and enter BI Removed Date.",
+   "how": "Set by the Close Account button with your name and the date; you can type why the account is closed (No TPL Discovered Note). Then take our billing indicator off in the hospital EMR and enter BI Removed Date.",
    "kind": "Filled by the system",
    "steps": [
     {
@@ -6893,10 +6904,10 @@ window.DATA = {
     {
      "screen": "ed-notes",
      "rect": [
-      554,
-      245,
-      612,
-      312
+      537,
+      148,
+      628,
+      256
      ],
      "text": "The ED Visit is first on the tab, and its ED Visit Notes come first: Triage Notes, HPI Notes, Discharge Notes.",
      "kind": "look",
@@ -6905,14 +6916,26 @@ window.DATA = {
     {
      "screen": "ed-notes",
      "rect": [
-      576,
-      464,
+      554,
+      322,
       300,
       52
      ],
      "text": "Each note has its own files. Click + Add file under the note to attach a document, for example the discharge papers.",
      "kind": "look",
      "help": "Up to 10 files per note. They are also listed in All Files on the Overview."
+    },
+    {
+     "screen": "ed-notes",
+     "rect": [
+      537,
+      423,
+      628,
+      130
+     ],
+     "text": "X-ray and CT reports have their own box: Imaging Reports (X-ray, CT). Click + Add file.",
+     "kind": "look",
+     "help": "Not in Case Files. The tag says how many are there; All Files on the Overview lists them too."
     },
     {
      "screen": "ed-notes-hpi",
