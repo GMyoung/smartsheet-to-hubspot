@@ -2328,6 +2328,64 @@ window.DATA = {
   {
    "id": 18,
    "group": "2. The hospital visit",
+   "name": "Same Incident (MVA 1 of 2, seat in the car)",
+   "isNew": true,
+   "hph": [],
+   "nm": [],
+   "was": "Not a column before; typed in a cell as \"MVA 1 of 2\", with where the person sat.",
+   "where": "Hospital EMR tab, ED Visit card: Same Incident box",
+   "how": "Click + Link a Patient and pick the other patient: the ones with the same Date of Service at the same hospital are offered, or search by name or MRN. Both records then say Patient 1 of 2 and Patient 2 of 2, and each shows the other with a link. Pick Position in Vehicle for where the person was.",
+   "kind": "An entry in a card",
+   "steps": [
+    {
+     "screen": "patients-list",
+     "rect": [
+      276,
+      289,
+      142,
+      26
+     ],
+     "text": "Open ICT Patients in the left menu and click the patient's name.",
+     "kind": "open"
+    },
+    {
+     "screen": "tabs-more",
+     "rect": [
+      960,
+      150,
+      150,
+      26
+     ],
+     "text": "On the patient page, click More, then Hospital EMR. (On a wide screen it can be in the row itself.)",
+     "kind": "tab"
+    },
+    {
+     "screen": "ed-incident",
+     "rect": [
+      538,
+      230,
+      628,
+      190
+     ],
+     "text": "Here it is: Same Incident.",
+     "kind": "field"
+    },
+    {
+     "screen": "ed-incident-linked",
+     "rect": [
+      546,
+      208,
+      400,
+      175
+     ],
+     "text": "Here it is: Patient 1 of 3, Position in Vehicle and the linked patients.",
+     "kind": "field"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "group": "2. The hospital visit",
    "name": "Provider Notes",
    "isNew": false,
    "hph": [
@@ -2375,7 +2433,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 20,
    "group": "2. The hospital visit",
    "name": "DETAIL/ADMISSION STATUS",
    "isNew": false,
@@ -2470,7 +2528,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 21,
    "group": "2. The hospital visit",
    "name": "ED visit charges ($)",
    "isNew": false,
@@ -2519,7 +2577,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 21,
+   "id": 22,
    "group": "2. The hospital visit",
    "name": "INTAKE/TIME TO CALL",
    "isNew": false,
@@ -2590,7 +2648,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 22,
+   "id": 23,
    "group": "2. The hospital visit",
    "name": "INTAKE TIMESTAMP",
    "isNew": false,
@@ -2639,7 +2697,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 23,
+   "id": 24,
    "group": "2. The hospital visit",
    "name": "LINK TO PATIENT FILES",
    "isNew": false,
@@ -2699,10 +2757,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      572,
-      416,
-      270,
-      112
+      546,
+      371,
+      290,
+      100
      ],
      "text": "Here it is: Police / Crash Report, Case Files.",
      "kind": "field"
@@ -2743,7 +2801,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 24,
+   "id": 25,
    "group": "2. The hospital visit",
    "name": "Came Back to ER",
    "isNew": false,
@@ -2770,7 +2828,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 25,
+   "id": 26,
    "group": "3. Calls and contact",
    "name": "Lead Owner",
    "isNew": false,
@@ -2819,7 +2877,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 26,
+   "id": 27,
    "group": "3. Calls and contact",
    "name": "Calling Team Agent",
    "isNew": false,
@@ -2868,7 +2926,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 28,
    "group": "3. Calls and contact",
    "name": "CONTACT DATE",
    "isNew": false,
@@ -2941,7 +2999,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 29,
    "group": "3. Calls and contact",
    "name": "Case Management DETAILS",
    "isNew": false,
@@ -3014,7 +3072,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 30,
    "group": "3. Calls and contact",
    "name": "LTM/LVM",
    "isNew": false,
@@ -3065,7 +3123,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 30,
+   "id": 31,
    "group": "3. Calls and contact",
    "name": "No Answer/ No contact",
    "isNew": false,
@@ -3116,7 +3174,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 32,
    "group": "3. Calls and contact",
    "name": "NO CALL/Pt REFUSED",
    "isNew": false,
@@ -3156,7 +3214,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 33,
    "group": "3. Calls and contact",
    "name": "Assigned Case manager",
    "isNew": false,
@@ -3173,7 +3231,7 @@ window.DATA = {
    "steps": []
   },
   {
-   "id": 33,
+   "id": 34,
    "group": "4. Case type",
    "name": "PI",
    "isNew": false,
@@ -3224,7 +3282,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 34,
+   "id": 35,
    "group": "4. Case type",
    "name": "WC",
    "isNew": false,
@@ -3275,7 +3333,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 35,
+   "id": 36,
    "group": "4. Case type",
    "name": "Maybe TPL",
    "isNew": false,
@@ -3326,7 +3384,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 36,
+   "id": 37,
    "group": "4. Case type",
    "name": "At fault Drivers",
    "isNew": false,
@@ -3377,7 +3435,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 37,
+   "id": 38,
    "group": "4. Case type",
    "name": "NO TPL/NO CASE",
    "isNew": false,
@@ -3450,7 +3508,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 38,
+   "id": 39,
    "group": "4. Case type",
    "name": "Not finalised/Unclear TPL Status",
    "isNew": false,
@@ -3501,7 +3559,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 39,
+   "id": 40,
    "group": "4. Case type",
    "name": "Referral Case",
    "isNew": false,
@@ -3550,7 +3608,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 40,
+   "id": 41,
    "group": "4. Case type",
    "name": "Lost Case",
    "isNew": false,
@@ -3588,7 +3646,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 41,
+   "id": 42,
    "group": "4. Case type",
    "name": "Private health insurance",
    "isNew": false,
@@ -3628,10 +3686,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      633,
-      597,
-      117,
-      31
+      610,
+      651,
+      104,
+      27
      ],
      "text": "Here it is: + Add Insurance.",
      "kind": "field"
@@ -3650,7 +3708,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 42,
+   "id": 43,
    "group": "4. Case type",
    "name": "Commercial insurance",
    "isNew": false,
@@ -3690,10 +3748,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      633,
-      597,
-      117,
-      31
+      610,
+      651,
+      104,
+      27
      ],
      "text": "Here it is: + Add Insurance.",
      "kind": "field"
@@ -3701,7 +3759,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 43,
+   "id": 44,
    "group": "4. Case type",
    "name": "Nursing Home",
    "isNew": false,
@@ -3752,7 +3810,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 44,
+   "id": 45,
    "group": "4. Case type",
    "name": "School/Sports injury",
    "isNew": false,
@@ -3803,7 +3861,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 45,
+   "id": 46,
    "group": "4. Case type",
    "name": "Union WC",
    "isNew": false,
@@ -3865,10 +3923,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      633,
-      597,
-      117,
-      31
+      610,
+      651,
+      104,
+      27
      ],
      "text": "Here it is: + Add Insurance.",
      "kind": "field"
@@ -3876,7 +3934,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 46,
+   "id": 47,
    "group": "4. Case type",
    "name": "Federal WC",
    "isNew": false,
@@ -3938,10 +3996,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      633,
-      597,
-      117,
-      31
+      610,
+      651,
+      104,
+      27
      ],
      "text": "Here it is: + Add Insurance.",
      "kind": "field"
@@ -3949,7 +4007,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 47,
+   "id": 48,
    "group": "5. Insurance",
    "name": "Insurance / Responsible Payer",
    "isNew": false,
@@ -3989,10 +4047,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      633,
-      597,
-      117,
-      31
+      610,
+      651,
+      104,
+      27
      ],
      "text": "Click + Add Insurance and pick the Coverage Type.",
      "kind": "click"
@@ -4022,10 +4080,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      572,
-      304,
-      270,
-      170
+      546,
+      269,
+      290,
+      150
      ],
      "text": "Here it is: Police Report Number, Police Department, Police / Crash Report.",
      "kind": "field"
@@ -4033,7 +4091,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 48,
+   "id": 49,
    "group": "5. Insurance",
    "name": "Health insurance carrier",
    "isNew": false,
@@ -4071,10 +4129,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      633,
-      597,
-      117,
-      31
+      610,
+      651,
+      104,
+      27
      ],
      "text": "Here it is: + Add Insurance.",
      "kind": "field"
@@ -4093,7 +4151,54 @@ window.DATA = {
    ]
   },
   {
-   "id": 49,
+   "id": 50,
+   "group": "5. Insurance",
+   "name": "Self Pay (no health insurance)",
+   "isNew": true,
+   "hph": [],
+   "nm": [],
+   "was": "Not a column before; typed in a cell when the patient has no health insurance.",
+   "where": "Insurance and Verification tab: Health Insurance box, Health Insurance Status",
+   "how": "Pick Self Pay (No Health Insurance). It is not a policy: do not add an insurance for it. The box says Has Health Insurance by itself once a Health policy is on the list.",
+   "kind": "One pick from a list",
+   "steps": [
+    {
+     "screen": "patients-list",
+     "rect": [
+      276,
+      289,
+      142,
+      26
+     ],
+     "text": "Open ICT Patients in the left menu and click the patient's name.",
+     "kind": "open"
+    },
+    {
+     "screen": "overview-1",
+     "rect": [
+      687,
+      93,
+      188,
+      38
+     ],
+     "text": "On the patient page, click the Insurance and Verification tab. (On a narrow screen it can be under More.)",
+     "kind": "tab"
+    },
+    {
+     "screen": "insurance-selfpay",
+     "rect": [
+      856,
+      503,
+      306,
+      156
+     ],
+     "text": "Here it is: Health Insurance: Health Insurance Status = Self Pay.",
+     "kind": "field"
+    }
+   ]
+  },
+  {
+   "id": 51,
    "group": "5. Insurance",
    "name": "MedPay/ UIM",
    "isNew": false,
@@ -4133,10 +4238,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      633,
-      597,
-      117,
-      31
+      610,
+      651,
+      104,
+      27
      ],
      "text": "Here it is: + Add Insurance.",
      "kind": "field"
@@ -4155,7 +4260,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 50,
+   "id": 52,
    "group": "5. Insurance",
    "name": "TPL Insurance confirmed",
    "isNew": false,
@@ -4228,7 +4333,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 51,
+   "id": 53,
    "group": "5. Insurance",
    "name": "Insurance Info Last Update Timestamp",
    "isNew": false,
@@ -4279,7 +4384,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 52,
+   "id": 54,
    "group": "5. Insurance",
    "name": "Insurance Team Agent",
    "isNew": false,
@@ -4330,7 +4435,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 53,
+   "id": 55,
    "group": "5. Insurance",
    "name": "Insurance added to EZDocs",
    "isNew": false,
@@ -4381,7 +4486,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 54,
+   "id": 56,
    "group": "6. Attorney",
    "name": "AgreeD to speak to IN network Atty",
    "isNew": false,
@@ -4432,7 +4537,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 55,
+   "id": 57,
    "group": "6. Attorney",
    "name": "Referral Timestamp / ATTY Referral Date",
    "isNew": false,
@@ -4484,7 +4589,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 56,
+   "id": 58,
    "group": "6. Attorney",
    "name": "Attorney's Detail",
    "isNew": false,
@@ -4557,7 +4662,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 57,
+   "id": 59,
    "group": "6. Attorney",
    "name": "Attorney Contact Details",
    "isNew": false,
@@ -4619,7 +4724,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 58,
+   "id": 60,
    "group": "6. Attorney",
    "name": "Agreement sent/ PT's not sent back yet",
    "isNew": false,
@@ -4670,7 +4775,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 59,
+   "id": 61,
    "group": "6. Attorney",
    "name": "Signed with Atty; Signing Date with IN-N Atty",
    "isNew": false,
@@ -4723,7 +4828,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 60,
+   "id": 62,
    "group": "6. Attorney",
    "name": "Attorney Declined Case",
    "isNew": false,
@@ -4774,7 +4879,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 61,
+   "id": 63,
    "group": "6. Attorney",
    "name": "Patient has own Atty",
    "isNew": false,
@@ -4825,7 +4930,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 62,
+   "id": 64,
    "group": "6. Attorney",
    "name": "Own Attorney; Own Law-Firm; Own Atty/Law-Firm Detail",
    "isNew": false,
@@ -4891,7 +4996,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 63,
+   "id": 65,
    "group": "6. Attorney",
    "name": "Signed with OUT-N Atty",
    "isNew": false,
@@ -4964,7 +5069,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 64,
+   "id": 66,
    "group": "7. Medical follow-up and appointments",
    "name": "Needs Appt",
    "isNew": false,
@@ -5015,7 +5120,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 65,
+   "id": 67,
    "group": "7. Medical follow-up and appointments",
    "name": "Appt Scheduled",
    "isNew": false,
@@ -5066,7 +5171,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 66,
+   "id": 68,
    "group": "7. Medical follow-up and appointments",
    "name": "Appt Location",
    "isNew": false,
@@ -5117,7 +5222,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 67,
+   "id": 69,
    "group": "7. Medical follow-up and appointments",
    "name": "Medical Appt Details",
    "isNew": false,
@@ -5179,7 +5284,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 68,
+   "id": 70,
    "group": "7. Medical follow-up and appointments",
    "name": "Medical Follow-up Details",
    "isNew": false,
@@ -5230,7 +5335,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 69,
+   "id": 71,
    "group": "7. Medical follow-up and appointments",
    "name": "Scheduled Extra Appointment; Details Of EA",
    "isNew": false,
@@ -5283,7 +5388,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 70,
+   "id": 72,
    "group": "7. Medical follow-up and appointments",
    "name": "Referred Back To HPH / NM",
    "isNew": false,
@@ -5334,7 +5439,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 71,
+   "id": 73,
    "group": "7. Medical follow-up and appointments",
    "name": "Accepted By HPH / NWM",
    "isNew": false,
@@ -5385,7 +5490,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 72,
+   "id": 74,
    "group": "7. Medical follow-up and appointments",
    "name": "Added to Nimbly",
    "isNew": false,
@@ -5425,7 +5530,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 73,
+   "id": 75,
    "group": "7. Medical follow-up and appointments",
    "name": "Added to LF General",
    "isNew": false,
@@ -5442,7 +5547,7 @@ window.DATA = {
    "steps": []
   },
   {
-   "id": 74,
+   "id": 76,
    "group": "8. Hospital account, records and liens",
    "name": "Billing Indicator Added to HPH / EPIC",
    "isNew": false,
@@ -5515,7 +5620,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 75,
+   "id": 77,
    "group": "8. Hospital account, records and liens",
    "name": "Billing Added To EPIC",
    "isNew": false,
@@ -5564,7 +5669,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 76,
+   "id": 78,
    "group": "8. Hospital account, records and liens",
    "name": "Atty info added to Epic",
    "isNew": false,
@@ -5613,7 +5718,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 77,
+   "id": 79,
    "group": "8. Hospital account, records and liens",
    "name": "No Discovery - Closed after 30 days",
    "isNew": false,
@@ -5623,7 +5728,7 @@ window.DATA = {
    "nm": [],
    "was": "Tick: closed after 30 days with nothing found.",
    "where": "Hospital EMR Tracker: No TPL Discovered: Close Account",
-   "how": "On the deadline (15 days for Humboldt Park, 30 for other hospitals, counted from the DOS) the hospital team gets \"Hospital processing period ended\". Click the red button, or record Reason Kept Open Past Deadline. The weekly reviews stop.",
+   "how": "On the deadline (30 days from the DOS for every hospital, unless another number is typed in Deadline Settings) the hospital team gets \"Hospital processing period ended\". Click the red button, or record Reason Kept Open Past Deadline. The weekly reviews stop.",
    "kind": "A stage or status",
    "steps": [
     {
@@ -5669,11 +5774,22 @@ window.DATA = {
      ],
      "text": "Here it is: The hospital deadline.",
      "kind": "field"
+    },
+    {
+     "screen": "tracker-deadline",
+     "rect": [
+      546,
+      403,
+      200,
+      42
+     ],
+     "text": "Here it is: Deadline Settings: Hospital Processing Period (Days), 30 unless you type another number.",
+     "kind": "field"
     }
    ]
   },
   {
-   "id": 78,
+   "id": 80,
    "group": "8. Hospital account, records and liens",
    "name": "Account Closed",
    "isNew": false,
@@ -5722,7 +5838,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 79,
+   "id": 81,
    "group": "8. Hospital account, records and liens",
    "name": "MR & BILLING SENT; MR & BILLING DETAILS",
    "isNew": false,
@@ -5772,7 +5888,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 80,
+   "id": 82,
    "group": "8. Hospital account, records and liens",
    "name": "Liens, hospital bills and payments",
    "isNew": true,
@@ -5841,7 +5957,7 @@ window.DATA = {
    ]
   },
   {
-   "id": 81,
+   "id": 83,
    "group": "9. Not columns to fill",
    "name": "SS",
    "isNew": false,
@@ -5858,7 +5974,7 @@ window.DATA = {
    "steps": []
   },
   {
-   "id": 82,
+   "id": 84,
    "group": "9. Not columns to fill",
    "name": "Abbreviations",
    "isNew": false,
@@ -5873,7 +5989,7 @@ window.DATA = {
    "steps": []
   },
   {
-   "id": 83,
+   "id": 85,
    "group": "9. Not columns to fill",
    "name": "Color Keys / COLOR KEY",
    "isNew": false,
@@ -6284,10 +6400,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      572,
-      247,
-      270,
-      48
+      546,
+      219,
+      290,
+      46
      ],
      "text": "The Insurance and Verification tab shows the Case Type but you do not change it there. It says: Change it on the Overview tab (Case box).",
      "kind": "look",
@@ -6316,10 +6432,10 @@ window.DATA = {
     {
      "screen": "insurance-top",
      "rect": [
-      633,
-      597,
-      117,
-      31
+      610,
+      651,
+      104,
+      27
      ],
      "text": "Click + Add Insurance.",
      "kind": "click",
@@ -7012,6 +7128,234 @@ window.DATA = {
    ]
   },
   {
+   "slug": "same-incident",
+   "title": "Link patients from the same accident",
+   "about": "In the Same Incident box on the Hospital EMR tab. It replaces the typed note \"MVA 1 of 2\".",
+   "words": "same incident accident mva 1 of 2 related together link patients family passenger driver seat position in vehicle car unlink",
+   "steps": [
+    {
+     "screen": "tabs-more",
+     "rect": [
+      960,
+      150,
+      150,
+      26
+     ],
+     "text": "Click More, then Hospital EMR.",
+     "kind": "tab",
+     "help": "If Hospital EMR is already in the row of tabs, just click it."
+    },
+    {
+     "screen": "ed-incident",
+     "rect": [
+      538,
+      230,
+      628,
+      190
+     ],
+     "text": "Scroll to the bottom of the ED Visit card. The Same Incident box is under Visit.",
+     "kind": "look",
+     "help": "Not Linked means no other patient is linked to this one yet."
+    },
+    {
+     "screen": "ed-incident",
+     "rect": [
+      546,
+      303,
+      150,
+      38
+     ],
+     "text": "Pick Position in Vehicle: where this patient was (Driver, Front Passenger, Rear Passenger, Pedestrian ...).",
+     "kind": "pick",
+     "help": "It shows for a Motor Vehicle Accident. It saves by itself."
+    },
+    {
+     "screen": "ed-incident",
+     "rect": [
+      548,
+      383,
+      104,
+      26
+     ],
+     "text": "Click + Link a Patient.",
+     "kind": "click",
+     "help": ""
+    },
+    {
+     "screen": "ed-incident-link",
+     "rect": [
+      546,
+      424,
+      440,
+      80
+     ],
+     "text": "Patients with the same Date of Service at the same hospital are offered. Check the date of birth and the MRN.",
+     "kind": "look",
+     "help": ""
+    },
+    {
+     "screen": "ed-incident-link",
+     "rect": [
+      546,
+      366,
+      606,
+      52
+     ],
+     "text": "Someone else? Type a name or an MRN in Find the other patient.",
+     "kind": "type",
+     "help": ""
+    },
+    {
+     "screen": "ed-incident-link",
+     "rect": [
+      550,
+      449,
+      46,
+      26
+     ],
+     "text": "Click Link next to the right patient. Then click Done.",
+     "kind": "click",
+     "help": "Linking once is enough: the link shows on both records."
+    },
+    {
+     "screen": "ed-incident-linked",
+     "rect": [
+      546,
+      208,
+      400,
+      175
+     ],
+     "text": "Each record now says which patient it is (Patient 1 of 3) and lists the others with their position and stage.",
+     "kind": "look",
+     "help": "Click a name to open that patient. A third patient linked from either record is linked with everyone."
+    },
+    {
+     "screen": "ed-incident-linked",
+     "rect": [
+      870,
+      288,
+      52,
+      24
+     ],
+     "text": "Linked by mistake? Click Unlink, then Yes, Unlink.",
+     "kind": "click",
+     "help": "It takes that patient out of the incident. Nothing else changes on either record."
+    }
+   ]
+  },
+  {
+   "slug": "self-pay",
+   "title": "Mark a patient as Self Pay (no health insurance)",
+   "about": "Self Pay is not a policy. It is the Health Insurance Status, in the Health Insurance box on the Insurance and Verification tab.",
+   "words": "self pay selfpay no health insurance uninsured health insurance status has health insurance",
+   "steps": [
+    {
+     "screen": "overview-1",
+     "rect": [
+      687,
+      93,
+      188,
+      38
+     ],
+     "text": "Click the Insurance and Verification tab.",
+     "kind": "tab",
+     "help": "If it is not in the row of tabs, click More, then Insurance and Verification."
+    },
+    {
+     "screen": "insurance-top",
+     "rect": [
+      856,
+      440,
+      306,
+      156
+     ],
+     "text": "Find the Health Insurance box, under Hospital IDs.",
+     "kind": "look",
+     "help": "Not Known Yet means nobody has said whether the patient has health insurance."
+    },
+    {
+     "screen": "insurance-selfpay-list",
+     "rect": [
+      866,
+      574,
+      280,
+      136
+     ],
+     "text": "Click Health Insurance Status and pick Self Pay (No Health Insurance).",
+     "kind": "pick",
+     "help": "It saves by itself. Do not add an insurance for Self Pay."
+    },
+    {
+     "screen": "insurance-selfpay",
+     "rect": [
+      856,
+      503,
+      306,
+      156
+     ],
+     "text": "The box now shows the tag Self Pay.",
+     "kind": "look",
+     "help": "Has Health Insurance shows by itself once a Health Insurance policy is on the list."
+    }
+   ]
+  },
+  {
+   "slug": "processing-period",
+   "title": "Change the hospital processing period",
+   "about": "It is 30 days from the Date of Service for every hospital, unless you type another number.",
+   "words": "processing period deadline days 15 30 45 60 90 hospital processing deadline settings extend more time",
+   "steps": [
+    {
+     "screen": "tabs-more",
+     "rect": [
+      960,
+      150,
+      150,
+      26
+     ],
+     "text": "Click More, then Hospital EMR.",
+     "kind": "tab",
+     "help": "If Hospital EMR is already in the row of tabs, just click it."
+    },
+    {
+     "screen": "tracker-deadline",
+     "rect": [
+      538,
+      325,
+      130,
+      26
+     ],
+     "text": "On the Hospital EMR Tracker, scroll down and open Deadline Settings.",
+     "kind": "click",
+     "help": ""
+    },
+    {
+     "screen": "tracker-deadline",
+     "rect": [
+      546,
+      403,
+      200,
+      42
+     ],
+     "text": "Click Hospital Processing Period (Days) and type the number of days. Click out of the box to save.",
+     "kind": "type",
+     "help": "A whole number from 1 to 365."
+    },
+    {
+     "screen": "tracker-deadline",
+     "rect": [
+      546,
+      354,
+      210,
+      40
+     ],
+     "text": "The Hospital Processing Deadline moves with it: the Date of Service plus the days.",
+     "kind": "look",
+     "help": "The task 7 days before the deadline and the deadline-day flag follow the new date."
+    }
+   ]
+  },
+  {
    "slug": "create-lien",
    "title": "Create a lien",
    "about": "On the Lien and Collection tab, once the insurance is verified.",
@@ -7242,6 +7586,18 @@ window.DATA = {
    "title": "Hospital EMR tab: ED Visit, Visit"
   },
   {
+   "id": "ed-incident",
+   "title": "Hospital EMR tab: ED Visit, Same Incident"
+  },
+  {
+   "id": "ed-incident-link",
+   "title": "Same Incident: Link a Patient"
+  },
+  {
+   "id": "ed-incident-linked",
+   "title": "Same Incident: linked patients"
+  },
+  {
    "id": "tracker-1",
    "title": "Hospital EMR tab: Hospital EMR Tracker, H2 and H3"
   },
@@ -7258,6 +7614,10 @@ window.DATA = {
    "title": "Hospital EMR Tracker: closing the account"
   },
   {
+   "id": "tracker-deadline",
+   "title": "Hospital EMR Tracker: Deadline Settings"
+  },
+  {
    "id": "log-call",
    "title": "Log a Call"
   },
@@ -7267,7 +7627,15 @@ window.DATA = {
   },
   {
    "id": "insurance-top",
-   "title": "Insurance and Verification tab: Case Documents"
+   "title": "Insurance and Verification tab: Case Documents, Hospital IDs, Health Insurance"
+  },
+  {
+   "id": "insurance-selfpay",
+   "title": "Insurance and Verification tab: Health Insurance, Self Pay"
+  },
+  {
+   "id": "insurance-selfpay-list",
+   "title": "Health Insurance: the Health Insurance Status list"
   },
   {
    "id": "insurance-coverage-type",
