@@ -6739,7 +6739,7 @@ window.DATA = {
      ],
      "text": "Add a note if you like. Click Confirm No TPL / No Case.",
      "kind": "save",
-     "help": "Today's date and your name are recorded. The patient moves to the stage No Case, so the Overview and the call tasks stop asking for a call. The hospital team is told to remove the billing indicator and close the account. The Case Type is then locked."
+     "help": "Today's date and your name are recorded. The patient moves to the stage No Case, so the Overview and the call tasks stop asking for a call, and the engagement steps are replaced by one line, Engagement: Closed. The hospital team is told to remove the billing indicator and close the account. The Case Type is then locked."
     },
     {
      "screen": "insurance-notpl",
@@ -6751,7 +6751,7 @@ window.DATA = {
      ],
      "text": "To undo it, click Undo Confirmation in this box at the bottom of the Insurance and Verification tab.",
      "kind": "look",
-     "help": "Use it if it was a mistake or a payer was found after all. The case is open again (Connected if the patient was reached, Attempted if not) and the Case Type can be changed. (The button shows only once No TPL / No Case is confirmed, so it is not in this picture.)"
+     "help": "Use it if it was a mistake or a payer was found after all. The case is open again (Connected if the patient was reached, Attempted if not), the engagement steps come back and the Case Type can be changed. (The button shows only once No TPL / No Case is confirmed, so it is not in this picture.)"
     }
    ]
   },
@@ -7475,7 +7475,7 @@ window.DATA = {
      ],
      "text": "Where each team stands: Call Team, Insurance, Attorney and Hospital EMR, each with its steps and a progress bar.",
      "kind": "look",
-     "help": ""
+     "help": "A closed case (No TPL / No Case confirmed, or the stage No Case or No Response) shows one box, Engagement: Closed, in place of the first three. The steps come back when the case is opened again."
     },
     {
      "screen": "overview-2",
