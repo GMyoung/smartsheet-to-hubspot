@@ -1659,10 +1659,10 @@ window.DATA = {
     {
      "screen": "demographics-2",
      "rect": [
-      573,
-      200,
-      270,
-      93
+      546,
+      198,
+      290,
+      86
      ],
      "text": "Here it is: Phone Number, Secondary Phone Number.",
      "kind": "field"
@@ -1783,10 +1783,10 @@ window.DATA = {
     {
      "screen": "demographics-2",
      "rect": [
-      866,
-      145,
-      298,
-      410
+      856,
+      151,
+      308,
+      366
      ],
      "text": "Here it is: Address.",
      "kind": "field"
@@ -1834,12 +1834,12 @@ window.DATA = {
     {
      "screen": "demographics-2",
      "rect": [
-      573,
-      314,
-      270,
-      36
+      546,
+      300,
+      290,
+      56
      ],
-     "text": "Here it is: Email.",
+     "text": "Here it is: Email: type or paste it and click out of the box; it says Saved.",
      "kind": "field"
     }
    ]
@@ -6739,7 +6739,7 @@ window.DATA = {
      ],
      "text": "Add a note if you like. Click Confirm No TPL / No Case.",
      "kind": "save",
-     "help": "Today's date and your name are recorded. The hospital team is told to remove the billing indicator and close the account. The Case Type is then locked."
+     "help": "Today's date and your name are recorded. The patient moves to the stage No Case, so the Overview and the call tasks stop asking for a call. The hospital team is told to remove the billing indicator and close the account. The Case Type is then locked."
     },
     {
      "screen": "insurance-notpl",
@@ -6751,7 +6751,7 @@ window.DATA = {
      ],
      "text": "To undo it, click Undo Confirmation in this box at the bottom of the Insurance and Verification tab.",
      "kind": "look",
-     "help": "Use it if it was a mistake or a payer was found after all. Only then can the Case Type be changed. (The button shows only once No TPL / No Case is confirmed, so it is not in this picture.)"
+     "help": "Use it if it was a mistake or a payer was found after all. The case is open again (Connected if the patient was reached, Attempted if not) and the Case Type can be changed. (The button shows only once No TPL / No Case is confirmed, so it is not in this picture.)"
     }
    ]
   },
