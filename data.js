@@ -3497,10 +3497,10 @@ window.DATA = {
     {
      "screen": "insurance-notpl",
      "rect": [
-      554,
-      439,
-      612,
-      100
+      537,
+      277,
+      628,
+      170
      ],
      "text": "Here it is: No TPL / No Case Confirmation.",
      "kind": "field"
@@ -5756,10 +5756,10 @@ window.DATA = {
     {
      "screen": "tracker-3",
      "rect": [
-      554,
-      458,
-      612,
-      250
+      537,
+      420,
+      628,
+      262
      ],
      "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case).",
      "kind": "field"
@@ -5827,10 +5827,10 @@ window.DATA = {
     {
      "screen": "tracker-3",
      "rect": [
-      554,
-      458,
-      612,
-      250
+      537,
+      420,
+      628,
+      262
      ],
      "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case).",
      "kind": "field"
@@ -6708,22 +6708,22 @@ window.DATA = {
     {
      "screen": "insurance-notpl",
      "rect": [
-      571,
-      494,
-      174,
+      554,
+      405,
+      156,
       26
      ],
-     "text": "Or click Confirm No TPL / No Case at the bottom of the Insurance and Verification tab.",
+     "text": "Or click the red button Confirm No TPL / No Case at the bottom of the Insurance and Verification tab. A question opens; nothing is saved yet.",
      "kind": "click",
-     "help": ""
+     "help": "The box shows Open or Closed at the top and one line, Hospital account, with what the hospital team did. The hospital team has the same kind of box on the Hospital EMR tab, No TPL Discovered: Close the Account, with the line Call team. Either box closes the case for the call team."
     },
     {
      "screen": "insurance-notpl-reason",
      "rect": [
-      589,
-      574,
-      536,
-      142
+      569,
+      543,
+      558,
+      124
      ],
      "text": "Pick the Reason: No Case, No Response, TPL Case: No Coverage or Patient at Fault: No MedPay.",
      "kind": "pick",
@@ -6732,24 +6732,24 @@ window.DATA = {
     {
      "screen": "insurance-notpl-form",
      "rect": [
-      588,
-      680,
-      174,
-      28
+      569,
+      627,
+      178,
+      25
      ],
-     "text": "Add a note if you like. Click Confirm No TPL / No Case.",
+     "text": "Add a note if you like (Note is optional). Click Yes, Confirm No TPL / No Case. Cancel closes the question and saves nothing.",
      "kind": "save",
      "help": "Today's date and your name are recorded. The patient moves to the stage No Case, so the Overview and the call tasks stop asking for a call, and the engagement steps are replaced by one line, Engagement: Closed. The hospital team is told to remove the billing indicator and close the account. The Case Type is then locked."
     },
     {
      "screen": "insurance-notpl",
      "rect": [
-      554,
-      439,
-      612,
-      100
+      537,
+      277,
+      628,
+      170
      ],
-     "text": "To undo it, click Undo Confirmation in this box at the bottom of the Insurance and Verification tab.",
+     "text": "To undo it, click Undo Confirmation in this box at the bottom of the Insurance and Verification tab, then Yes, Undo the Confirmation.",
      "kind": "look",
      "help": "Use it if it was a mistake or a payer was found after all. The case is open again (Connected if the patient was reached, Attempted if not), the engagement steps come back and the Case Type can be changed. (The button shows only once No TPL / No Case is confirmed, so it is not in this picture.)"
     }

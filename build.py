@@ -80,12 +80,12 @@ CASE_TYPE = ('overview-1', [572, 485, 270, 44], 'Case Type (Overview tab, Case b
 DATE_OF_INJURY = ('overview-1', [572, 540, 270, 44], 'Date of Injury (Overview tab, Case box)')
 ADD_INSURANCE = ('insurance-top', [610, 651, 104, 27], '+ Add Insurance')
 STAGE = ('overview-1', [233, 377, 150, 36], 'Stage')
-NO_TPL = ('insurance-notpl', [554, 439, 612, 100], 'No TPL / No Case Confirmation')
+NO_TPL = ('insurance-notpl', [537, 277, 628, 170], 'No TPL / No Case Confirmation')
 STATUS = ('attorney-top', [571, 343, 190, 40], 'Attorney Status')
 CARE = ('overview-4', [554, 499, 612, 82], 'Liens and Care: the Care Coordination record')
 APPOINTMENT = ('overview-3', [581, 368, 575, 250], 'Initial Appointment')
 INJURY = ('ed-visit', [571, 346, 590, 72], 'Incident Type, Injured Body Parts, Other Injury Notes')
-CLOSE = ('tracker-3', [554, 458, 612, 250], 'No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case)')
+CLOSE = ('tracker-3', [537, 420, 628, 262], 'No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case)')
 OUTCOME = ('log-call', [1008, 315, 125, 48], 'Call outcome')
 LAST_CONTACT = ('overview-2', [556, 203, 298, 167], 'Last Contact')
 CALL_NOTES = ('log-call', [927, 450, 490, 55], 'The notes of the call')
@@ -346,11 +346,12 @@ TASKS = [
          ('overview-1', [572, 485, 270, 44], 'Overview tab, Case box: click Case Type and pick No TPL / No Case.', 'pick',
           'The button Confirm No TPL / No Case then shows in the same box. (It is not in this picture because this patient is not set to No TPL / No Case.)'),
          INSURANCE_TAB,
-         ('insurance-notpl', [571, 494, 174, 26], 'Or click Confirm No TPL / No Case at the bottom of the Insurance and Verification tab.', 'click'),
-         ('insurance-notpl-reason', [589, 574, 536, 142], 'Pick the Reason: No Case, No Response, TPL Case: No Coverage or Patient at Fault: No MedPay.', 'pick'),
-         ('insurance-notpl-form', [588, 680, 174, 28], 'Add a note if you like. Click Confirm No TPL / No Case.', 'save',
+         ('insurance-notpl', [554, 405, 156, 26], 'Or click the red button Confirm No TPL / No Case at the bottom of the Insurance and Verification tab. A question opens; nothing is saved yet.', 'click',
+          'The box shows Open or Closed at the top and one line, Hospital account, with what the hospital team did. The hospital team has the same kind of box on the Hospital EMR tab, No TPL Discovered: Close the Account, with the line Call team. Either box closes the case for the call team.'),
+         ('insurance-notpl-reason', [569, 543, 558, 124], 'Pick the Reason: No Case, No Response, TPL Case: No Coverage or Patient at Fault: No MedPay.', 'pick'),
+         ('insurance-notpl-form', [569, 627, 178, 25], 'Add a note if you like (Note is optional). Click Yes, Confirm No TPL / No Case. Cancel closes the question and saves nothing.', 'save',
           'Today\'s date and your name are recorded. The patient moves to the stage No Case, so the Overview and the call tasks stop asking for a call, and the engagement steps are replaced by one line, Engagement: Closed. The hospital team is told to remove the billing indicator and close the account. The Case Type is then locked.'),
-         ('insurance-notpl', [554, 439, 612, 100], 'To undo it, click Undo Confirmation in this box at the bottom of the Insurance and Verification tab.', 'look',
+         ('insurance-notpl', [537, 277, 628, 170], 'To undo it, click Undo Confirmation in this box at the bottom of the Insurance and Verification tab, then Yes, Undo the Confirmation.', 'look',
           'Use it if it was a mistake or a payer was found after all. The case is open again (Connected if the patient was reached, Attempted if not), the engagement steps come back and the Case Type can be changed. (The button shows only once No TPL / No Case is confirmed, so it is not in this picture.)'),
      ]},
     {'slug': 'attorney', 'title': 'Set Attorney Status, add the attorney and verify',
