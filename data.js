@@ -5761,7 +5761,7 @@ window.DATA = {
       612,
       250
      ],
-     "text": "Here it is: No TPL Discovered: Close the Account.",
+     "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case).",
      "kind": "field"
     },
     {
@@ -5832,7 +5832,7 @@ window.DATA = {
       612,
       250
      ],
-     "text": "Here it is: No TPL Discovered: Close the Account.",
+     "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case).",
      "kind": "field"
     }
    ]
