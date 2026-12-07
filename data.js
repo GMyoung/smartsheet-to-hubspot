@@ -3498,11 +3498,11 @@ window.DATA = {
      "screen": "insurance-notpl",
      "rect": [
       537,
-      277,
+      264,
       628,
-      170
+      182
      ],
-     "text": "Here it is: No TPL / No Case Confirmation.",
+     "text": "Here it is: No TPL / No Case Confirmation. It closes the hospital account too.",
      "kind": "field"
     }
    ]
@@ -5761,7 +5761,7 @@ window.DATA = {
       628,
       262
      ],
-     "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case).",
+     "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case). The call team's Confirm No TPL / No Case closes this account too.",
      "kind": "field"
     },
     {
@@ -5832,7 +5832,7 @@ window.DATA = {
       628,
       262
      ],
-     "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case).",
+     "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case). The call team's Confirm No TPL / No Case closes this account too.",
      "kind": "field"
     }
    ]
@@ -6708,19 +6708,19 @@ window.DATA = {
     {
      "screen": "insurance-notpl",
      "rect": [
-      554,
+      552,
       405,
       156,
       26
      ],
      "text": "Or click the red button Confirm No TPL / No Case at the bottom of the Insurance and Verification tab. A question opens; nothing is saved yet.",
      "kind": "click",
-     "help": "The box shows Open or Closed at the top and one line, Hospital account, with what the hospital team did. The hospital team has the same kind of box on the Hospital EMR tab, No TPL Discovered: Close the Account, with the line Call team. Either box closes the case for the call team."
+     "help": "One step closes both sides: the case for the call team and the hospital account. The hospital team has the same kind of box on the Hospital EMR tab, No TPL Discovered: Close the Account, and it also closes both sides. So either team can close, and the other team has nothing left to close."
     },
     {
      "screen": "insurance-notpl-reason",
      "rect": [
-      569,
+      567,
       543,
       558,
       124
@@ -6732,26 +6732,26 @@ window.DATA = {
     {
      "screen": "insurance-notpl-form",
      "rect": [
-      569,
+      567,
       627,
       178,
       25
      ],
      "text": "Add a note if you like (Note is optional). Click Yes, Confirm No TPL / No Case. Cancel closes the question and saves nothing.",
      "kind": "save",
-     "help": "Today's date and your name are recorded. The patient moves to the stage No Case, so the Overview and the call tasks stop asking for a call, and the engagement steps are replaced by one line, Engagement: Closed. The hospital team is told to remove the billing indicator and close the account. The Case Type is then locked."
+     "help": "Today's date and your name are recorded. The patient moves to the stage No Case, so the Overview and the call tasks stop asking for a call, and the engagement steps are replaced by one line, Engagement: Closed. The hospital account is closed in the same step (released to the hospital, the weekly reviews stop); the hospital team gets one task, Remove billing indicator, until BI Removed Date is entered. The Case Type is then locked."
     },
     {
      "screen": "insurance-notpl",
      "rect": [
       537,
-      277,
+      264,
       628,
-      170
+      182
      ],
      "text": "To undo it, click Undo Confirmation in this box at the bottom of the Insurance and Verification tab, then Yes, Undo the Confirmation.",
      "kind": "look",
-     "help": "Use it if it was a mistake or a payer was found after all. The case is open again (Connected if the patient was reached, Attempted if not), the engagement steps come back and the Case Type can be changed. (The button shows only once No TPL / No Case is confirmed, so it is not in this picture.)"
+     "help": "Use it if it was a mistake or a payer was found after all. The case is open again (Connected if the patient was reached, Attempted if not), the engagement steps come back, the hospital account is reopened and the Case Type can be changed. If the hospital team closed the case, the box shows Closed with no button: Reopen Account on the Hospital EMR tab opens it again. (The button shows only once No TPL / No Case is confirmed, so it is not in this picture.)"
     }
    ]
   },
