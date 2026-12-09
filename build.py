@@ -369,7 +369,7 @@ TASKS = [
           'A law firm that is not in the list becomes a Company when you save.'),
          ('attorney-form', [572, 478, 572, 60], 'Add the Phone, and the Fax or Email if you have them.', 'type'),
          ('attorney-form-save', [572, 443, 122, 34], 'Click Save Attorney.', 'save',
-          'A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it. Pick In 24 Hours or In 48 Hours to get a task at that time to ask the firm whether it reached the patient. It saves itself and completes itself when you enter Attorney Signed Date or Attorney Rejected Date.'),
+          'A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it, set to In 48 Hours: you get a task 48 hours later to ask the firm whether it reached the patient. Change it to In 24 Hours or No Reminder there. It saves itself and completes itself when you enter Attorney Signed Date or Attorney Rejected Date.'),
          ('attorney-current', [571, 607, 145, 32], 'After you call the law office, click Add New Verification on the attorney.', 'click'),
          ('attorney-verify-method', [573, 470, 570, 142], 'Pick the Verification Method: Phone, Email, Written Confirmation or Other.', 'pick'),
          ('attorney-verify-result', [573, 528, 570, 112], 'Pick the Result: Representing, Not Representing or Attempt to Verify Failed (Wrong Info).', 'pick',

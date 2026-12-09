@@ -6855,7 +6855,7 @@ window.DATA = {
      ],
      "text": "Click Save Attorney.",
      "kind": "save",
-     "help": "A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it. Pick In 24 Hours or In 48 Hours to get a task at that time to ask the firm whether it reached the patient. It saves itself and completes itself when you enter Attorney Signed Date or Attorney Rejected Date."
+     "help": "A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it, set to In 48 Hours: you get a task 48 hours later to ask the firm whether it reached the patient. Change it to In 24 Hours or No Reminder there. It saves itself and completes itself when you enter Attorney Signed Date or Attorney Rejected Date."
     },
     {
      "screen": "attorney-current",
