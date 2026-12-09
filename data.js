@@ -6793,9 +6793,9 @@ window.DATA = {
       170,
       180
      ],
-     "text": "Pick the status: Own Attorney, Referred to Attorney, Declined Attorney, Wants Referral or Undecided.",
+     "text": "Pick the status: Own Attorney, Referred to Attorney, Declined Attorney, Attorney Not Needed, Wants Referral or Undecided.",
      "kind": "pick",
-     "help": "The dates that fit the status show next to it: Referred to Attorney Date, Attorney Signed Date, Attorney Rejected Date."
+     "help": "The dates that fit the status show next to it: Referred to Attorney Date, Attorney Signed Date, Attorney Rejected Date. Attorney Not Needed (new, not in this picture) is for a case that needs no attorney, for example the patient is at fault; you can say why in Reason Attorney Is Not Needed."
     },
     {
      "screen": "attorney-top",

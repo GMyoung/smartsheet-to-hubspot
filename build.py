@@ -360,8 +360,8 @@ TASKS = [
      'steps': [
          ATTORNEY_TAB,
          ('attorney-top', [571, 343, 190, 40], 'Under Does the Patient Have an Attorney?, click Attorney Status.', 'click'),
-         ('attorney-status', [572, 388, 170, 180], 'Pick the status: Own Attorney, Referred to Attorney, Declined Attorney, Wants Referral or Undecided.', 'pick',
-          'The dates that fit the status show next to it: Referred to Attorney Date, Attorney Signed Date, Attorney Rejected Date.'),
+         ('attorney-status', [572, 388, 170, 180], 'Pick the status: Own Attorney, Referred to Attorney, Declined Attorney, Attorney Not Needed, Wants Referral or Undecided.', 'pick',
+          'The dates that fit the status show next to it: Referred to Attorney Date, Attorney Signed Date, Attorney Rejected Date. Attorney Not Needed (new, not in this picture) is for a case that needs no attorney, for example the patient is at fault; you can say why in Reason Attorney Is Not Needed.'),
          ('attorney-top', [635, 243, 112, 30], 'Click + Add Attorney.', 'click'),
          ('attorney-form', [572, 143, 572, 56], 'Pick the Role. The patient\'s own lawyer is the Current Patient Attorney.', 'pick',
           'This test patient already has a current attorney, so this picture lists only Previous Attorney on This Case and Defense Attorney (Insurance Side). To change the current attorney use Replace Attorney.'),
