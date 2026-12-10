@@ -340,11 +340,11 @@ TASKS = [
           "With two policies of one type, the higher one is that type's Primary: the case verification looks at it."),
      ]},
     {'slug': 'confirm-no-tpl-no-case', 'title': 'Confirm No TPL / No Case',
-     'about': 'When there is no insurance and no case. It is one button.',
+     'about': 'When there is no insurance and no case. Pick the Case Type, then the Reason.',
      'words': 'no tpl no case confirm confirmation undo reason hospital close account billing indicator',
      'steps': [
          ('overview-1', [572, 485, 270, 44], 'Overview tab, Case box: click Case Type and pick No TPL / No Case.', 'pick',
-          'The button Confirm No TPL / No Case then shows in the same box. (It is not in this picture because this patient is not set to No TPL / No Case.)'),
+          'A yellow box, Not closed yet, then shows under it with a Reason list. Pick the Reason (No Case, No Response, TPL Case: No Coverage or Patient at Fault: No MedPay) and the patient is closed at once: no button, no question. Picking only the Case Type does not close the patient. (The yellow box is not in this picture because this patient is not set to No TPL / No Case.)'),
          INSURANCE_TAB,
          ('insurance-notpl', [552, 405, 156, 26], 'Or click the red button Confirm No TPL / No Case at the bottom of the Insurance and Verification tab. A question opens; nothing is saved yet.', 'click',
           'One step closes both sides: the case for the call team and the hospital account. The hospital team has the same kind of box on the Hospital EMR tab, No TPL Discovered: Close the Account, and it also closes both sides. So either team can close, and the other team has nothing left to close.'),
