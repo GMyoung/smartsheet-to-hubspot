@@ -1314,12 +1314,12 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "overview-3",
+     "screen": "left-card",
      "rect": [
-      233,
-      432,
+      168,
+      491,
       200,
-      40
+      31
      ],
      "text": "Here it is: ICT Intake Date. It is on the left card, whichever tab is open.",
      "kind": "field"
@@ -2106,7 +2106,7 @@ window.DATA = {
     "Q"
    ],
    "was": "Date of injury.",
-   "where": "Overview tab, Case box: Date of Injury. Also on the Hospital EMR tab, ED Visit card",
+   "where": "Left card: Date of Injury. Also the Overview tab, Case box, and the Hospital EMR tab, ED Visit card",
    "how": "Click the value and type the date.",
    "kind": "Same fact, one field",
    "steps": [
@@ -2122,25 +2122,14 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "tabs-more",
+     "screen": "left-card",
      "rect": [
-      960,
-      150,
-      150,
-      26
+      168,
+      456,
+      200,
+      31
      ],
-     "text": "On the patient page, click More, then Hospital EMR. (On a wide screen it can be in the row itself.)",
-     "kind": "tab"
-    },
-    {
-     "screen": "ed-visit",
-     "rect": [
-      974,
-      292,
-      180,
-      38
-     ],
-     "text": "Here it is: Date of Injury.",
+     "text": "Here it is: Date of Injury. It is on the left card, whichever tab is open.",
      "kind": "field"
     },
     {
@@ -2163,6 +2152,28 @@ window.DATA = {
       44
      ],
      "text": "Here it is: Date of Injury (Overview tab, Case box).",
+     "kind": "field"
+    },
+    {
+     "screen": "tabs-more",
+     "rect": [
+      960,
+      150,
+      150,
+      26
+     ],
+     "text": "On the patient page, click More, then Hospital EMR. (On a wide screen it can be in the row itself.)",
+     "kind": "tab"
+    },
+    {
+     "screen": "ed-visit",
+     "rect": [
+      974,
+      292,
+      180,
+      38
+     ],
+     "text": "Here it is: Date of Injury.",
      "kind": "field"
     }
    ]
@@ -5080,8 +5091,8 @@ window.DATA = {
     "AB"
    ],
    "was": "Tick: needs an appointment.",
-   "where": "Overview tab: Medical Follow-up = Requests Coordination",
-   "how": "Pick Requests Coordination and the Medical Follow-up Destination. A Care Coordination record and the task \"Book first visit\" are made by themselves.",
+   "where": "Overview tab: Medical Follow-up = Care with Our Provider",
+   "how": "Pick Care with Our Provider and the Medical Follow-up Destination. A Care Coordination record and the task \"Book first visit\" are made by themselves.",
    "kind": "One pick from a list",
    "steps": [
     {
@@ -5517,12 +5528,12 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "overview-3",
+     "screen": "left-card",
      "rect": [
-      233,
-      620,
-      260,
-      58
+      168,
+      632,
+      230,
+      32
      ],
      "text": "Here it is: Nimbly Patient Link. It is on the left card, whichever tab is open.",
      "kind": "field"
@@ -5607,12 +5618,12 @@ window.DATA = {
      "kind": "field"
     },
     {
-     "screen": "overview-3",
+     "screen": "left-card",
      "rect": [
-      233,
-      574,
+      168,
+      597,
       200,
-      40
+      31
      ],
      "text": "Here it is: BI Added Date. It is on the left card, whichever tab is open.",
      "kind": "field"
@@ -7536,6 +7547,10 @@ window.DATA = {
   {
    "id": "overview-duplicate",
    "title": "Overview tab: Possible Duplicate Patient"
+  },
+  {
+   "id": "left-card",
+   "title": "Patient page: the left card, About This ICT Patient"
   },
   {
    "id": "overview-1",

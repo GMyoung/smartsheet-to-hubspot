@@ -22,6 +22,7 @@ SCREENS = [
     ('new-patient-created', 'New ICT Patient page: after Create', 'Create the patient'),
     ('new-patient-email', 'New ICT Patient page: Email Draft and Create Another Patient', 'Create the patient'),
     ('overview-duplicate', 'Overview tab: Possible Duplicate Patient', 'Create the patient'),
+    ('left-card', 'Patient page: the left card, About This ICT Patient', 'Open the patient'),
     ('overview-1', 'Patient page: Overview tab, Next Step and the Case box', 'Open the patient'),
     ('overview-casetype', 'Overview tab: the Case Type list', 'Overview'),
     ('overview-2', 'Overview tab: Last Contact, Letters, Where each team stands', 'Open the patient'),
@@ -93,7 +94,7 @@ COVER_HEALTH = ('insurance-coverage-type', [573, 516, 570, 32], 'Health Insuranc
 COVER_MEDPAY = ('insurance-coverage-type', [573, 484, 570, 32], 'MedPay (in the Coverage Type list)')
 
 TARGETS = {
-    'Date / Intake DATE': [('overview-3', [233, 432, 200, 40], 'ICT Intake Date'), ('ed-visit', [772, 431, 190, 38], 'ICT Intake Date')],
+    'Date / Intake DATE': [('left-card', [168, 491, 200, 31], 'ICT Intake Date'), ('ed-visit', [772, 431, 190, 38], 'ICT Intake Date')],
     'LAST NAME (GUARDIAN)': [('new-patient', [712, 152, 170, 53], 'Last Name'), ('demographics-1', [974, 304, 180, 36], 'Last Name'),
                              ('demographics-3', [537, 525, 628, 200], 'Parent / Guardian (for a patient under 18)')],
     'FIRST NAME': [('new-patient', [352, 152, 170, 53], 'First Name'), ('demographics-1', [571, 304, 190, 36], 'First Name')],
@@ -108,7 +109,7 @@ TARGETS = {
     'Account Number': [('new-patient', [532, 433, 170, 53], 'Hospital Account Number'), ('ed-notes', [702, 620, 150, 38], 'Hospital Account Number')],
     'HPH ER': [('new-patient', [459, 363, 170, 53], 'Hospital Facility'), ('ed-visit', [571, 292, 190, 38], 'Hospital Facility')],
     'Patient Engagement Specialist': [('overview-1', [881, 465, 200, 40], 'Owner')],
-    'Date Of Injury (DOI)': [('ed-visit', [974, 292, 180, 38], 'Date of Injury'), DATE_OF_INJURY],
+    'Date Of Injury (DOI)': [('left-card', [168, 456, 200, 31], 'Date of Injury'), DATE_OF_INJURY, ('ed-visit', [974, 292, 180, 38], 'Date of Injury')],
     '(new) Date of Service (DOS)': [('new-patient', [352, 504, 190, 53], 'Date of Service (DOS)'), ('ed-visit', [772, 292, 190, 38], 'Date of Service (DOS)')],
     'BIBA': [('ed-visit', [571, 432, 190, 38], 'BIBA')],
     'Chief Complaint / CHIEF COMPLAINT': [INJURY],
@@ -168,9 +169,9 @@ TARGETS = {
     'Scheduled Extra Appointment; Details Of EA': [CARE],
     'Referred Back To HPH / NM': [('overview-3', [581, 317, 280, 40], 'Medical Follow-up Destination')],
     'Accepted By HPH / NWM': [APPOINTMENT],
-    'Added to Nimbly': [('overview-3', [233, 620, 260, 58], 'Nimbly Patient Link')],
+    'Added to Nimbly': [('left-card', [168, 632, 230, 32], 'Nimbly Patient Link')],
     'Billing Indicator Added to HPH / EPIC': [('tracker-1', [556, 210, 52, 22], 'H1 BI'), ('tracker-2', [576, 601, 590, 115], 'H1 BI: BI Added Date (under Completed)'),
-                                              ('overview-3', [233, 574, 200, 40], 'BI Added Date')],
+                                              ('left-card', [168, 597, 200, 31], 'BI Added Date')],
     'Billing Added To EPIC': [('tracker-1', [556, 282, 297, 280], 'H2 Coverage Added to Hospital EMR')],
     'Atty info added to Epic': [('tracker-1', [556, 282, 297, 280], 'H2: Patient Attorney Added to Hospital Date')],
     'No Discovery - Closed after 30 days': [CLOSE, ('tracker-1', [553, 169, 170, 22], 'The hospital deadline'),
@@ -201,7 +202,7 @@ TAB_STEP = {
     'Log a Call': ('activities-menu', [1305, 281, 190, 26],
                    'On the patient page, click Add activities, then Log a call. (The Call button under the patient name does the same.)'),
 }
-TAB_OF = {'overview': 'Overview', 'demographics': 'Patient Demographics', 'ed': 'Hospital EMR', 'tracker': 'Hospital EMR',
+TAB_OF = {'left': 'Overview', 'overview': 'Overview', 'demographics': 'Patient Demographics', 'ed': 'Hospital EMR', 'tracker': 'Hospital EMR',
           'insurance': 'Insurance and Verification', 'attorney': 'Patient Attorney', 'lien': 'Lien and Collection', 'log': 'Log a Call'}
 BEFORE = {
     'insurance-form': ('insurance-top', [610, 651, 104, 27], 'Click + Add Insurance and pick the Coverage Type.'),

@@ -44,7 +44,8 @@ All are 1568 x 726 (`build.py` stops on any other size, and on a picture in `img
 |---|---|---|
 | `new-patient` | New ICT Patient page | `coverage-card/src/app/pages/Home.tsx` |
 | `patients-list` | ICT Patients list | the list's columns or the left menu |
-| `overview-1`, `-2`, `-3`, `-4`, `overview-casetype`, `whats-left` | Patient page: tab row, Next Step, Case box, Last Contact, Letters, team boxes, Liens and Care, Medical Follow-up and the left card; the Case Type list; the What's Left panel | `OverviewCard.tsx`, the left sidebar, the tab row |
+| `left-card` | The left card, About This ICT Patient (retaken 2026-12-23 with Date of Injury) | the left card's fields |
+| `overview-1`, `-2`, `-3`, `-4`, `overview-casetype`, `whats-left` | Patient page: tab row, Next Step, Case box, Last Contact, Letters, team boxes, Liens and Care, Medical Follow-up; the Case Type list; the What's Left panel | `OverviewCard.tsx`, the left sidebar, the tab row |
 | `tabs-more`, `activities-menu` | The More tabs menu, the Add activities menu | the tab row, HubSpot's own menus |
 | `demographics-1`, `-2`, `-3` | Patient Demographics tab | `DemographicsCard.tsx`, `dob.tsx`, `address.tsx` |
 | `ed-notes`, `ed-notes-hpi`, `ed-visit` | Hospital EMR tab: ED Visit (its notes come first), the HPI Notes tab, the Visit card | `EdVisitCard.tsx`, `CaseNotesCard.tsx` |
