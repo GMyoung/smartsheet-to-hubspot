@@ -3595,25 +3595,14 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "overview-1",
-     "rect": [
-      877,
-      93,
-      149,
-      38
-     ],
-     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
-     "kind": "tab"
-    },
-    {
      "screen": "attorney-top",
      "rect": [
-      571,
-      343,
-      190,
-      40
+      476,
+      230,
+      219,
+      45
      ],
-     "text": "Here it is: Attorney Status.",
+     "text": "Here it is: Attorney Status. It is on the left card, whichever tab is open.",
      "kind": "field"
     }
    ]
@@ -3629,7 +3618,7 @@ window.DATA = {
    "nm": [],
    "was": "Tick: the case was lost.",
    "where": "No field",
-   "how": "Closest today: the stage No Case or No Response with its reason, or Attorney Rejected Date when the firm declined. (confirm with supervisor)",
+   "how": "Closest today: the stage No Case or No Response with its reason, or Firm Rejected the Patient on the firm when the firm declined. (confirm with supervisor)",
    "kind": "Not in HubSpot",
    "steps": [
     {
@@ -4524,25 +4513,14 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "overview-1",
-     "rect": [
-      877,
-      93,
-      149,
-      38
-     ],
-     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
-     "kind": "tab"
-    },
-    {
      "screen": "attorney-top",
      "rect": [
-      571,
-      343,
-      190,
-      40
+      476,
+      230,
+      219,
+      45
      ],
-     "text": "Here it is: Attorney Status.",
+     "text": "Here it is: Attorney Status. It is on the left card, whichever tab is open.",
      "kind": "field"
     }
    ]
@@ -4576,6 +4554,28 @@ window.DATA = {
      "kind": "open"
     },
     {
+     "screen": "attorney-top",
+     "rect": [
+      523,
+      176,
+      88,
+      26
+     ],
+     "text": "Click + Add Attorney.",
+     "kind": "click"
+    },
+    {
+     "screen": "attorney-form",
+     "rect": [
+      477,
+      316,
+      719,
+      45
+     ],
+     "text": "Here it is: Referred On. It is on the left card, whichever tab is open.",
+     "kind": "field"
+    },
+    {
      "screen": "overview-1",
      "rect": [
       877,
@@ -4587,14 +4587,14 @@ window.DATA = {
      "kind": "tab"
     },
     {
-     "screen": "attorney-top",
+     "screen": "attorney-referred",
      "rect": [
-      772,
-      343,
-      190,
-      40
+      838,
+      514,
+      338,
+      24
      ],
-     "text": "Here it is: Referred to Attorney Date.",
+     "text": "Here it is: Referred On.",
      "kind": "field"
     }
    ]
@@ -4612,7 +4612,7 @@ window.DATA = {
    ],
    "was": "The network firm we referred to.",
    "where": "Patient Attorney tab, Attorneys card: + Add Attorney",
-   "how": "Add the firm with the Role Referred To (Pending Sign-up) and pick the Law Firm from the list (type part of the name; a new firm is saved as a company). When the patient signs, enter Attorney Signed Date: the firm becomes the Current Patient Attorney by itself.",
+   "how": "Add the firm with the Role Referred To (Pending Sign-up) and pick the Law Firm from the list (type part of the name; a new firm is saved as a company). When the patient signs, click Patient Signed on the firm: it becomes the Current Patient Attorney.",
    "kind": "An entry in a card",
    "steps": [
     {
@@ -4627,23 +4627,12 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "overview-1",
-     "rect": [
-      877,
-      93,
-      149,
-      38
-     ],
-     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
-     "kind": "tab"
-    },
-    {
      "screen": "attorney-top",
      "rect": [
-      635,
-      243,
-      112,
-      30
+      523,
+      176,
+      88,
+      26
      ],
      "text": "Click + Add Attorney.",
      "kind": "click"
@@ -4651,23 +4640,23 @@ window.DATA = {
     {
      "screen": "attorney-form",
      "rect": [
-      572,
-      222,
-      572,
-      152
+      477,
+      182,
+      719,
+      120
      ],
-     "text": "Here it is: Attorney Name, Law Firm.",
+     "text": "Here it is: Law Firm, Attorney Name. It is on the left card, whichever tab is open.",
      "kind": "field"
     },
     {
-     "screen": "attorney-top",
+     "screen": "attorney-referred",
      "rect": [
-      554,
-      478,
-      612,
-      248
+      466,
+      299,
+      744,
+      427
      ],
-     "text": "Here it is: Current Patient Attorney.",
+     "text": "Here it is: Referred To: Pending Sign-up. It is on the left card, whichever tab is open.",
      "kind": "field"
     }
    ]
@@ -4700,23 +4689,12 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "overview-1",
-     "rect": [
-      877,
-      93,
-      149,
-      38
-     ],
-     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
-     "kind": "tab"
-    },
-    {
      "screen": "attorney-top",
      "rect": [
-      635,
-      243,
-      112,
-      30
+      523,
+      176,
+      88,
+      26
      ],
      "text": "Click + Add Attorney.",
      "kind": "click"
@@ -4724,12 +4702,12 @@ window.DATA = {
     {
      "screen": "attorney-form",
      "rect": [
-      572,
-      478,
-      572,
-      248
+      477,
+      376,
+      719,
+      197
      ],
-     "text": "Here it is: Phone, Fax, Email, Address.",
+     "text": "Here it is: Phone, Fax, Email, Address. It is on the left card, whichever tab is open.",
      "kind": "field"
     }
    ]
@@ -4746,7 +4724,7 @@ window.DATA = {
     "BC"
    ],
    "was": "Tick: agreement sent, not signed yet.",
-   "where": "Patient Attorney tab: Referred to Attorney Date filled, Attorney Signed Date still empty",
+   "where": "Patient Attorney tab: the firm stands under Referred To: Pending Sign-up",
    "how": "No tick box: a referral without a signed date is waiting for the signature, and the attorney step stays yellow. The agreement can be added with + Add File under the attorney.",
    "kind": "A stage or status",
    "steps": [
@@ -4762,25 +4740,14 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "overview-1",
+     "screen": "attorney-referred",
      "rect": [
-      877,
-      93,
-      149,
-      38
+      490,
+      377,
+      72,
+      17
      ],
-     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
-     "kind": "tab"
-    },
-    {
-     "screen": "attorney-top",
-     "rect": [
-      772,
-      343,
-      382,
-      40
-     ],
-     "text": "Here it is: Referred date filled, Signed date still empty.",
+     "text": "Here it is: Pending Sign-up. It is on the left card, whichever tab is open.",
      "kind": "field"
     }
    ]
@@ -4799,8 +4766,8 @@ window.DATA = {
     "BE"
    ],
    "was": "Tick and date: signed with the network attorney.",
-   "where": "Patient Attorney tab: Attorney Signed Date",
-   "how": "Enter the date once the firm confirms. The date is the tick.",
+   "where": "Patient Attorney tab: Patient Signed on the firm",
+   "how": "Click it once the firm confirms, and pick the day. The day shows as Signed On on the firm.",
    "kind": "Same fact, one field",
    "steps": [
     {
@@ -4813,6 +4780,17 @@ window.DATA = {
      ],
      "text": "Open ICT Patients in the left menu and click the patient's name.",
      "kind": "open"
+    },
+    {
+     "screen": "attorney-referred",
+     "rect": [
+      488,
+      620,
+      80,
+      24
+     ],
+     "text": "Here it is: Patient Signed. It is on the left card, whichever tab is open.",
+     "kind": "field"
     },
     {
      "screen": "overview-1",
@@ -4828,12 +4806,12 @@ window.DATA = {
     {
      "screen": "attorney-top",
      "rect": [
-      974,
-      343,
-      180,
-      40
+      838,
+      558,
+      338,
+      24
      ],
-     "text": "Here it is: Attorney Signed Date.",
+     "text": "Here it is: Signed On.",
      "kind": "field"
     }
    ]
@@ -4850,8 +4828,8 @@ window.DATA = {
     "BB"
    ],
    "was": "Tick: the firm declined.",
-   "where": "Patient Attorney tab: Attorney Rejected Date",
-   "how": "Enter the date the firm declined. (The patient not wanting an attorney is different: Attorney Status = Declined Attorney.)",
+   "where": "Patient Attorney tab: Firm Rejected the Patient on the firm",
+   "how": "Click it and pick the day. If the firm takes the case later, click Firm Took the Case After All on it. (The patient not wanting an attorney is different: Attorney Status = Declined Attorney.)",
    "kind": "Same fact, one field",
    "steps": [
     {
@@ -4877,14 +4855,25 @@ window.DATA = {
      "kind": "tab"
     },
     {
-     "screen": "attorney-top",
+     "screen": "attorney-referred",
      "rect": [
-      571,
-      399,
-      190,
-      40
+      570,
+      620,
+      127,
+      24
      ],
-     "text": "Here it is: Attorney Rejected Date.",
+     "text": "Here it is: Firm Rejected the Patient.",
+     "kind": "field"
+    },
+    {
+     "screen": "attorney-rejected",
+     "rect": [
+      838,
+      658,
+      338,
+      24
+     ],
+     "text": "Here it is: Rejected On.",
      "kind": "field"
     }
    ]
@@ -4917,25 +4906,14 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "overview-1",
-     "rect": [
-      877,
-      93,
-      149,
-      38
-     ],
-     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
-     "kind": "tab"
-    },
-    {
      "screen": "attorney-top",
      "rect": [
-      571,
-      343,
-      190,
-      40
+      476,
+      230,
+      219,
+      45
      ],
-     "text": "Here it is: Attorney Status.",
+     "text": "Here it is: Attorney Status. It is on the left card, whichever tab is open.",
      "kind": "field"
     }
    ]
@@ -4972,23 +4950,12 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "overview-1",
-     "rect": [
-      877,
-      93,
-      149,
-      38
-     ],
-     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
-     "kind": "tab"
-    },
-    {
      "screen": "attorney-top",
      "rect": [
-      635,
-      243,
-      112,
-      30
+      523,
+      176,
+      88,
+      26
      ],
      "text": "Click + Add Attorney.",
      "kind": "click"
@@ -4996,12 +4963,12 @@ window.DATA = {
     {
      "screen": "attorney-form",
      "rect": [
-      572,
-      143,
-      572,
-      583
+      466,
+      70,
+      744,
+      628
      ],
-     "text": "Here it is: New Attorney.",
+     "text": "Here it is: New Attorney. It is on the left card, whichever tab is open.",
      "kind": "field"
     }
    ]
@@ -5047,10 +5014,10 @@ window.DATA = {
     {
      "screen": "attorney-current",
      "rect": [
-      571,
-      607,
-      145,
-      32
+      488,
+      693,
+      114,
+      27
      ],
      "text": "On the current attorney, click Add New Verification.",
      "kind": "click"
@@ -5069,12 +5036,12 @@ window.DATA = {
     {
      "screen": "attorney-top",
      "rect": [
-      573,
-      566,
-      133,
-      22
+      490,
+      376,
+      104,
+      18
      ],
-     "text": "Here it is: Representing (Verified).",
+     "text": "Here it is: Representing (Verified). It is on the left card, whichever tab is open.",
      "kind": "field"
     }
    ]
@@ -6787,34 +6754,34 @@ window.DATA = {
     {
      "screen": "attorney-top",
      "rect": [
-      571,
-      343,
-      190,
-      40
+      476,
+      230,
+      219,
+      45
      ],
-     "text": "Under Does the Patient Have an Attorney?, click Attorney Status.",
+     "text": "Click Attorney Status.",
      "kind": "click",
      "help": ""
     },
     {
      "screen": "attorney-status",
      "rect": [
-      572,
-      388,
-      170,
-      180
+      476,
+      276,
+      218,
+      140
      ],
      "text": "Pick the status: Own Attorney, Referred to Attorney, Declined Attorney, Attorney Not Needed, Wants Referral or Undecided.",
      "kind": "pick",
-     "help": "The dates that fit the status show next to it: Referred to Attorney Date, Attorney Signed Date, Attorney Rejected Date. Attorney Not Needed (new, not in this picture) is for a case that needs no attorney, for example the patient is at fault; you can say why in Reason Attorney Is Not Needed."
+     "help": "It saves itself. Attorney Not Needed is for a case that needs no attorney, for example the patient is at fault: type why in Why Is No Attorney Needed?, then it is saved. History at the right shows who changed the status and when. The dates are on each firm, not here."
     },
     {
      "screen": "attorney-top",
      "rect": [
-      635,
-      243,
-      112,
-      30
+      523,
+      176,
+      88,
+      26
      ],
      "text": "Click + Add Attorney.",
      "kind": "click",
@@ -6823,58 +6790,58 @@ window.DATA = {
     {
      "screen": "attorney-form",
      "rect": [
-      572,
-      143,
-      572,
-      56
+      477,
+      121,
+      719,
+      44
      ],
      "text": "Pick the Role. The patient's own lawyer is the Current Patient Attorney.",
      "kind": "pick",
-     "help": "This test patient already has a current attorney, so this picture lists only Previous Attorney on This Case and Defense Attorney (Insurance Side). To change the current attorney use Replace Attorney."
+     "help": "A firm you refer the patient to is Referred To (Pending Sign-up), as in this picture. A patient who already has a current attorney does not get Current Patient Attorney in the list: to change the attorney use Replace Attorney."
     },
     {
      "screen": "attorney-form",
      "rect": [
-      572,
-      223,
-      572,
-      150
+      477,
+      182,
+      719,
+      120
      ],
-     "text": "Type the Attorney Name (required) and pick the Law Firm.",
+     "text": "Type the Law Firm (required) and pick it from the list. The Attorney Name is optional.",
      "kind": "type",
      "help": "A law firm that is not in the list becomes a Company when you save."
     },
     {
      "screen": "attorney-form",
      "rect": [
-      572,
-      478,
-      572,
-      60
+      477,
+      376,
+      401,
+      45
      ],
      "text": "Add the Phone, and the Fax or Email if you have them.",
      "kind": "type",
      "help": ""
     },
     {
-     "screen": "attorney-form-save",
+     "screen": "attorney-form",
      "rect": [
-      572,
-      443,
-      122,
-      34
+      477,
+      658,
+      96,
+      30
      ],
      "text": "Click Save Attorney.",
      "kind": "save",
-     "help": "A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it, set to In 48 Hours: you get a task 48 hours later to ask the firm whether it reached the patient. Change it to In 24 Hours or No Reminder there. It saves itself and completes itself when you enter Attorney Signed Date or Attorney Rejected Date."
+     "help": "A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it, set to In 48 Hours: you get a task 48 hours later to ask the firm whether it reached the patient. Change it to In 24 Hours or No Reminder there. It saves itself and completes itself when you click Patient Signed or Firm Rejected the Patient."
     },
     {
      "screen": "attorney-current",
      "rect": [
-      571,
-      607,
-      145,
-      32
+      488,
+      693,
+      114,
+      27
      ],
      "text": "After you call the law office, click Add New Verification on the attorney.",
      "kind": "click",
@@ -6915,6 +6882,62 @@ window.DATA = {
      "text": "Click Save Verification. The attorney shows Representing (Verified).",
      "kind": "save",
      "help": ""
+    }
+   ]
+  },
+  {
+   "slug": "attorney-referral",
+   "title": "The patient signed, or the firm said no",
+   "about": "On a firm you referred the patient to. Patient Attorney tab.",
+   "words": "attorney referral referred firm patient signed signed date rejected declined rejected date firm said no changed mind took the case after all accepted pick up the case undo rejection",
+   "steps": [
+    {
+     "screen": "overview-1",
+     "rect": [
+      877,
+      93,
+      149,
+      38
+     ],
+     "text": "Click the Patient Attorney tab.",
+     "kind": "tab",
+     "help": "If it is not in the row of tabs, click More, then Patient Attorney."
+    },
+    {
+     "screen": "attorney-referred",
+     "rect": [
+      488,
+      620,
+      80,
+      24
+     ],
+     "text": "The patient signed: on the firm, click Patient Signed and pick the day.",
+     "kind": "click",
+     "help": "The firm becomes the Current Patient Attorney, and the sign-up counts as its verification."
+    },
+    {
+     "screen": "attorney-referred",
+     "rect": [
+      570,
+      620,
+      127,
+      24
+     ],
+     "text": "The firm said no: click Firm Rejected the Patient, pick the day and confirm.",
+     "kind": "click",
+     "help": "The firm moves to Previous Attorneys, marked Rejected by the Firm. Add the next firm with + Add Attorney, or change Attorney Status."
+    },
+    {
+     "screen": "attorney-rejected",
+     "rect": [
+      488,
+      702,
+      136,
+      22
+     ],
+     "text": "The firm takes the case after all: on the rejected firm, click Firm Took the Case After All.",
+     "kind": "click",
+     "help": "It goes back under Referred To: Pending Sign-up with its referral date, and the earlier rejection stays visible as Rejected Before. When the patient signs, click Patient Signed on it."
     }
    ]
   },
@@ -7717,8 +7740,12 @@ window.DATA = {
    "title": "Attorneys card: New Attorney"
   },
   {
-   "id": "attorney-form-save",
-   "title": "Attorneys card: New Attorney, Save Attorney"
+   "id": "attorney-referred",
+   "title": "Attorneys card: a firm under Referred To: Pending Sign-up"
+  },
+  {
+   "id": "attorney-rejected",
+   "title": "Attorneys card: a firm that rejected the patient"
   },
   {
    "id": "attorney-current",

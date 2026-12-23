@@ -52,7 +52,7 @@ All are 1568 x 726 (`build.py` stops on any other size, and on a picture in `img
 | `tracker-1`, `-mid`, `-2`, `-3` | Hospital EMR Tracker: H2 and H3, H4 to H7, Completed (1): H1, closing the account | `HospitalTrackerCard.tsx` |
 | `log-call`, `log-call-outcome` | Log a Call and its Call outcome list | HubSpot's call form, the call outcomes |
 | `insurance-top`, `-coverage-type`, `-form`, `-form-save`, `-policy`, `-second`, `-moveup`, `-moved`, `-verify`, `-verify-result`, `-verify-failed`, `-notpl`, `-notpl-form`, `-notpl-reason` | Insurance and Verification tab: Case Documents, the New Insurance form, the Payer Order (two policies), Verify, No TPL / No Case Confirmation | `CoverageCard.tsx` |
-| `attorney-top`, `-status`, `-form`, `-form-save`, `-current`, `-verify`, `-verify-method`, `-verify-result` | Patient Attorney tab | `AttorneyCard.tsx` |
+| `attorney-top`, `-status`, `-form`, `-current`, `-referred`, `-rejected` (retaken 2026-12-23), `-verify`, `-verify-method`, `-verify-result` | Patient Attorney tab | `AttorneyCard.tsx` |
 | `lien-top`, `lien-form` | Lien and Collection tab, New Lien | the Lien and Collection card |
 
 The demo patient has two policies on purpose (Allstate first, Progressive second, made up) so the Payer Order list shows Move Up and Move Down. Keep Allstate first.
