@@ -44,15 +44,15 @@ All are 1568 x 726 (`build.py` stops on any other size, and on a picture in `img
 |---|---|---|
 | `new-patient` | New ICT Patient page | `coverage-card/src/app/pages/Home.tsx` |
 | `patients-list` | ICT Patients list | the list's columns or the left menu |
-| `left-card` | The left card, About This ICT Patient (retaken 2026-12-23 with Date of Injury) | the left card's fields |
-| `overview-1`, `-2`, `-3`, `-4`, `overview-casetype`, `whats-left` | Patient page: tab row, Next Step, Case box, Last Contact, Letters, team boxes, Liens and Care, Medical Follow-up; the Case Type list; the What's Left panel | `OverviewCard.tsx`, the left sidebar, the tab row |
+| `left-card` | The left card, About This ICT Patient (retaken 2026-12-29 without Hospital Team Owner) | the left card's fields |
+| `overview-1`, `-2`, `-3`, `-4`, `overview-casetype`, `overview-callback`, `-notclosed`, `-closed`, `whats-left` | Patient page: tab row, Next Step, Case box, Last Contact with Callback Time, Not closed yet, the closed case with Undo Confirmation, Letters, team boxes, Liens and Care, Medical Follow-up; the Case Type list; the What's Left panel | `OverviewCard.tsx`, the left sidebar, the tab row |
 | `tabs-more`, `activities-menu` | The More tabs menu, the Add activities menu | the tab row, HubSpot's own menus |
 | `demographics-1`, `-2`, `-3` | Patient Demographics tab | `DemographicsCard.tsx`, `dob.tsx`, `address.tsx` |
 | `ed-notes`, `ed-notes-hpi`, `ed-visit` | Hospital EMR tab: ED Visit (its notes come first), the HPI Notes tab, the Visit card | `EdVisitCard.tsx`, `CaseNotesCard.tsx` |
-| `tracker-1`, `-mid`, `-2`, `-3` | Hospital EMR Tracker: H2 and H3, H4 to H7, Completed (1): H1, closing the account | `HospitalTrackerCard.tsx` |
+| `tracker-1`, `-3`, `-close`, `ed-other-visits` | Hospital EMR tab: H1 to H3 and the Step 2 box, the closed case, Close the hospital account?, Other ER / Hospital Visits (retaken 2026-12-29) | `HospitalTrackerCard.tsx` |
 | `log-call`, `log-call-outcome` | Log a Call and its Call outcome list | HubSpot's call form, the call outcomes |
-| `insurance-top`, `-coverage-type`, `-form`, `-form-save`, `-policy`, `-second`, `-moveup`, `-moved`, `-verify`, `-verify-result`, `-verify-failed`, `-notpl`, `-notpl-form`, `-notpl-reason` | Insurance and Verification tab: Case Documents, the New Insurance form, the Payer Order (two policies), Verify, No TPL / No Case Confirmation | `CoverageCard.tsx` |
-| `attorney-top`, `-status`, `-form`, `-current`, `-referred`, `-rejected` (retaken 2026-12-23), `-verify`, `-verify-method`, `-verify-result` | Patient Attorney tab | `AttorneyCard.tsx` |
+| `insurance-top`, `-coverage-type`, `-form`, `-form-save`, `-policy`, `-second`, `-added`, `-moved`, `-verify`, `-verify-result`, `-verify-failed`, `-notpl`, `-notpl-form`, `-notpl-reason` | Insurance and Verification tab: Case Documents, the New Insurance form, the Payer Order (two policies), Verify, Added to Hospital EMR, Step 1: Close the Case (the last four retaken 2026-12-29 on an administrator's screen) | `CoverageCard.tsx` |
+| `attorney-top`, `-status`, `-form`, `-current`, `-referred`, `-rejected`, `-rejected-edit` (rejected ones retaken 2026-12-29), `-verify`, `-verify-method`, `-verify-result` | Patient Attorney tab | `AttorneyCard.tsx` |
 | `lien-top`, `lien-form` | Lien and Collection tab, New Lien | the Lien and Collection card |
 
 The demo patient has two policies on purpose (Allstate first, Progressive second, made up) so the Payer Order list shows Move Up and Move Down. Keep Allstate first.

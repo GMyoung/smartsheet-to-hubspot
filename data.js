@@ -1317,7 +1317,7 @@ window.DATA = {
      "screen": "left-card",
      "rect": [
       168,
-      491,
+      572,
       200,
       31
      ],
@@ -2125,7 +2125,7 @@ window.DATA = {
      "screen": "left-card",
      "rect": [
       168,
-      456,
+      537,
       200,
       31
      ],
@@ -2597,8 +2597,8 @@ window.DATA = {
    ],
    "nm": [],
    "was": "Best time to call.",
-   "where": "No field",
-   "how": "For a set time, tick \"Create a To-do task to follow up\" when you log a call and pick the date and time: it becomes the Callback Time and the patient shows in the Callback Queue. A general preference (\"mornings\") goes in a note.",
+   "where": "Overview tab, under Last Contact: Callback Time",
+   "how": "HubSpot sets the next Callback Time after every call: not reached, the next working day; spoke with the patient and the engagement is not completed, 2 working days later. For another time pick Quick Callback or click Callback Time; a time you set for a later day stays. A follow-up task of the type Call also sets it (a To-do does not). A general preference (\"mornings\") goes in a note.",
    "kind": "Done in another place",
    "steps": [
     {
@@ -2624,36 +2624,14 @@ window.DATA = {
      "kind": "tab"
     },
     {
-     "screen": "overview-2",
+     "screen": "overview-callback",
      "rect": [
-      572,
-      306,
-      270,
-      42
+      979,
+      395,
+      212,
+      82
      ],
-     "text": "Here it is: Callback Time, under Last Contact: click it and pick the day and time.",
-     "kind": "field"
-    },
-    {
-     "screen": "activities-menu",
-     "rect": [
-      1305,
-      281,
-      190,
-      26
-     ],
-     "text": "On the patient page, click Add activities, then Log a call. (The Call button under the patient name does the same.)",
-     "kind": "tab"
-    },
-    {
-     "screen": "log-call",
-     "rect": [
-      927,
-      579,
-      380,
-      26
-     ],
-     "text": "Here it is: A follow-up task: its time is the Callback Time.",
+     "text": "Here it is: Callback Time and Quick Callback, under Last Contact. HubSpot sets the time after every call.",
      "kind": "field"
     }
    ]
@@ -2821,10 +2799,43 @@ window.DATA = {
    ],
    "nm": [],
    "was": "Tick: the patient returned to the ER.",
-   "where": "A new ICT Patient",
-   "how": "A new hospital visit is a new case: create a new patient with the new DOS and account number. The yellow Possible Duplicate Patient box will show the earlier visit; keep both (Not a Duplicate).",
+   "where": "Hospital EMR tab, ED Visit card: Other ER / Hospital Visits",
+   "how": "Each account number is its own file. Click + Add Another Visit, or create a new patient with the new DOS and account number. The same accident (same MRN and Date of Injury) links by itself. A linked file with calls of its own asks \"Still work on this file?\": pick Yes, Keep Calling or No, Withdraw Its Tasks.",
    "kind": "Done in another place",
    "steps": [
+    {
+     "screen": "patients-list",
+     "rect": [
+      276,
+      289,
+      142,
+      26
+     ],
+     "text": "Open ICT Patients in the left menu and click the patient's name.",
+     "kind": "open"
+    },
+    {
+     "screen": "tabs-more",
+     "rect": [
+      960,
+      150,
+      150,
+      26
+     ],
+     "text": "On the patient page, click More, then Hospital EMR. (On a wide screen it can be in the row itself.)",
+     "kind": "tab"
+    },
+    {
+     "screen": "ed-other-visits",
+     "rect": [
+      479,
+      517,
+      97,
+      18
+     ],
+     "text": "Here it is: + Add Another Visit, in Other ER / Hospital Visits.",
+     "kind": "field"
+    },
     {
      "screen": "new-patient",
      "rect": [
@@ -2833,7 +2844,7 @@ window.DATA = {
       190,
       53
      ],
-     "text": "On the New ICT Patient page: A new patient with the new DOS.",
+     "text": "For a new patient you type it first, on the New ICT Patient page: A new patient with the new DOS.",
      "kind": "create"
     }
    ]
@@ -3457,8 +3468,8 @@ window.DATA = {
     "Y"
    ],
    "was": "Tick: nobody to bill, no case.",
-   "where": "Overview tab, Case box: Case Type = No TPL / No Case; then Insurance and Verification tab: No TPL / No Case Confirmation at the bottom",
-   "how": "Pick the case type, then click Confirm No TPL / No Case (it shows right there in the Case box, and at the bottom of the Insurance tab), pick the reason and confirm; the date and your name are recorded. The tabs then say so in red and the hospital team closes the account. If the patient simply does not qualify, close the stage as No Case with a No Case Reason.",
+   "where": "Overview tab, Case box: Case Type = No TPL / No Case, then Request to Close (also at the bottom of the Insurance and Verification tab)",
+   "how": "Pick the case type, click Request to Close, pick the Reason, write a Note and send it. Nothing is closed until an administrator approves. Then the hospital team closes the hospital account (step 2). If the patient simply does not qualify, close the stage as No Case with a No Case Reason.",
    "kind": "One pick from a list",
    "steps": [
     {
@@ -3508,12 +3519,12 @@ window.DATA = {
     {
      "screen": "insurance-notpl",
      "rect": [
-      537,
-      264,
-      628,
-      182
+      479,
+      630,
+      144,
+      22
      ],
-     "text": "Here it is: No TPL / No Case Confirmation. It closes the hospital account too.",
+     "text": "Here it is: Request to Close Case: No TPL / No Case (an administrator sees Close Case).",
      "kind": "field"
     }
    ]
@@ -3595,6 +3606,17 @@ window.DATA = {
      "kind": "open"
     },
     {
+     "screen": "overview-1",
+     "rect": [
+      877,
+      93,
+      149,
+      38
+     ],
+     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
+     "kind": "tab"
+    },
+    {
      "screen": "attorney-top",
      "rect": [
       476,
@@ -3602,7 +3624,7 @@ window.DATA = {
       219,
       45
      ],
-     "text": "Here it is: Attorney Status. It is on the left card, whichever tab is open.",
+     "text": "Here it is: Attorney Status.",
      "kind": "field"
     }
    ]
@@ -4447,7 +4469,7 @@ window.DATA = {
    ],
    "was": "Tick: insurance entered in EZDocs.",
    "where": "No field",
-   "how": "HubSpot does not track EZDocs. The date the insurance was added to the hospital account is on the Hospital EMR Tracker (part 8). (confirm with supervisor)",
+   "how": "HubSpot does not track EZDocs. The date the insurance was added to the hospital EMR is on the Insurance and Verification tab, box Added to Hospital EMR. (confirm with supervisor)",
    "kind": "Not in HubSpot",
    "steps": [
     {
@@ -4462,23 +4484,23 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "tabs-more",
+     "screen": "overview-1",
      "rect": [
-      960,
-      150,
-      150,
-      26
+      687,
+      93,
+      188,
+      38
      ],
-     "text": "On the patient page, click More, then Hospital EMR. (On a wide screen it can be in the row itself.)",
+     "text": "On the patient page, click the Insurance and Verification tab. (On a narrow screen it can be under More.)",
      "kind": "tab"
     },
     {
-     "screen": "tracker-1",
+     "screen": "insurance-added",
      "rect": [
-      574,
-      389,
-      270,
-      40
+      478,
+      599,
+      180,
+      30
      ],
      "text": "Here it is: TPL/WC Insurance Added to Hospital Date.",
      "kind": "field"
@@ -4513,6 +4535,17 @@ window.DATA = {
      "kind": "open"
     },
     {
+     "screen": "overview-1",
+     "rect": [
+      877,
+      93,
+      149,
+      38
+     ],
+     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
+     "kind": "tab"
+    },
+    {
      "screen": "attorney-top",
      "rect": [
       476,
@@ -4520,7 +4553,7 @@ window.DATA = {
       219,
       45
      ],
-     "text": "Here it is: Attorney Status. It is on the left card, whichever tab is open.",
+     "text": "Here it is: Attorney Status.",
      "kind": "field"
     }
    ]
@@ -4554,6 +4587,17 @@ window.DATA = {
      "kind": "open"
     },
     {
+     "screen": "overview-1",
+     "rect": [
+      877,
+      93,
+      149,
+      38
+     ],
+     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
+     "kind": "tab"
+    },
+    {
      "screen": "attorney-top",
      "rect": [
       523,
@@ -4572,19 +4616,8 @@ window.DATA = {
       719,
       45
      ],
-     "text": "Here it is: Referred On. It is on the left card, whichever tab is open.",
+     "text": "Here it is: Referred On.",
      "kind": "field"
-    },
-    {
-     "screen": "overview-1",
-     "rect": [
-      877,
-      93,
-      149,
-      38
-     ],
-     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
-     "kind": "tab"
     },
     {
      "screen": "attorney-referred",
@@ -4627,6 +4660,17 @@ window.DATA = {
      "kind": "open"
     },
     {
+     "screen": "overview-1",
+     "rect": [
+      877,
+      93,
+      149,
+      38
+     ],
+     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
+     "kind": "tab"
+    },
+    {
      "screen": "attorney-top",
      "rect": [
       523,
@@ -4645,7 +4689,7 @@ window.DATA = {
       719,
       120
      ],
-     "text": "Here it is: Law Firm, Attorney Name. It is on the left card, whichever tab is open.",
+     "text": "Here it is: Law Firm, Attorney Name.",
      "kind": "field"
     },
     {
@@ -4656,7 +4700,7 @@ window.DATA = {
       744,
       427
      ],
-     "text": "Here it is: Referred To: Pending Sign-up. It is on the left card, whichever tab is open.",
+     "text": "Here it is: Referred To: Pending Sign-up.",
      "kind": "field"
     }
    ]
@@ -4689,6 +4733,17 @@ window.DATA = {
      "kind": "open"
     },
     {
+     "screen": "overview-1",
+     "rect": [
+      877,
+      93,
+      149,
+      38
+     ],
+     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
+     "kind": "tab"
+    },
+    {
      "screen": "attorney-top",
      "rect": [
       523,
@@ -4707,7 +4762,7 @@ window.DATA = {
       719,
       197
      ],
-     "text": "Here it is: Phone, Fax, Email, Address. It is on the left card, whichever tab is open.",
+     "text": "Here it is: Phone, Fax, Email, Address.",
      "kind": "field"
     }
    ]
@@ -4740,6 +4795,17 @@ window.DATA = {
      "kind": "open"
     },
     {
+     "screen": "overview-1",
+     "rect": [
+      877,
+      93,
+      149,
+      38
+     ],
+     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
+     "kind": "tab"
+    },
+    {
      "screen": "attorney-referred",
      "rect": [
       490,
@@ -4747,7 +4813,7 @@ window.DATA = {
       72,
       17
      ],
-     "text": "Here it is: Pending Sign-up. It is on the left card, whichever tab is open.",
+     "text": "Here it is: Pending Sign-up.",
      "kind": "field"
     }
    ]
@@ -4782,17 +4848,6 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "attorney-referred",
-     "rect": [
-      488,
-      620,
-      80,
-      24
-     ],
-     "text": "Here it is: Patient Signed. It is on the left card, whichever tab is open.",
-     "kind": "field"
-    },
-    {
      "screen": "overview-1",
      "rect": [
       877,
@@ -4802,6 +4857,17 @@ window.DATA = {
      ],
      "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
      "kind": "tab"
+    },
+    {
+     "screen": "attorney-referred",
+     "rect": [
+      488,
+      620,
+      80,
+      24
+     ],
+     "text": "Here it is: Patient Signed.",
+     "kind": "field"
     },
     {
      "screen": "attorney-top",
@@ -4829,7 +4895,7 @@ window.DATA = {
    ],
    "was": "Tick: the firm declined.",
    "where": "Patient Attorney tab: Firm Rejected the Patient on the firm",
-   "how": "Click it and pick the day. If the firm takes the case later, click Firm Took the Case After All on it. (The patient not wanting an attorney is different: Attorney Status = Declined Attorney.)",
+   "how": "Click it and pick the day. If the firm takes the case later, click Edit on it and set Rejection to Firm Took the Case After All. (The patient not wanting an attorney is different: Attorney Status = Declined Attorney.)",
    "kind": "Same fact, one field",
    "steps": [
     {
@@ -4868,10 +4934,10 @@ window.DATA = {
     {
      "screen": "attorney-rejected",
      "rect": [
-      838,
-      658,
-      338,
-      24
+      841,
+      500,
+      335,
+      30
      ],
      "text": "Here it is: Rejected On.",
      "kind": "field"
@@ -4906,6 +4972,17 @@ window.DATA = {
      "kind": "open"
     },
     {
+     "screen": "overview-1",
+     "rect": [
+      877,
+      93,
+      149,
+      38
+     ],
+     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
+     "kind": "tab"
+    },
+    {
      "screen": "attorney-top",
      "rect": [
       476,
@@ -4913,7 +4990,7 @@ window.DATA = {
       219,
       45
      ],
-     "text": "Here it is: Attorney Status. It is on the left card, whichever tab is open.",
+     "text": "Here it is: Attorney Status.",
      "kind": "field"
     }
    ]
@@ -4950,6 +5027,17 @@ window.DATA = {
      "kind": "open"
     },
     {
+     "screen": "overview-1",
+     "rect": [
+      877,
+      93,
+      149,
+      38
+     ],
+     "text": "On the patient page, click the Patient Attorney tab. (On a narrow screen it can be under More.)",
+     "kind": "tab"
+    },
+    {
      "screen": "attorney-top",
      "rect": [
       523,
@@ -4968,7 +5056,7 @@ window.DATA = {
       744,
       628
      ],
-     "text": "Here it is: New Attorney. It is on the left card, whichever tab is open.",
+     "text": "Here it is: New Attorney.",
      "kind": "field"
     }
    ]
@@ -5041,7 +5129,7 @@ window.DATA = {
       104,
       18
      ],
-     "text": "Here it is: Representing (Verified). It is on the left card, whichever tab is open.",
+     "text": "Here it is: Representing (Verified).",
      "kind": "field"
     }
    ]
@@ -5378,7 +5466,7 @@ window.DATA = {
    ],
    "was": "Tick: referred back to the hospital.",
    "where": "Overview tab: Medical Follow-up Destination",
-   "how": "Pick HPH (after Complete Engagement the task \"Ask the hospital team to book the HPH appointment\" follows). For Northwestern pick Other Network Provider and name it (confirm with supervisor).",
+   "how": "Pick HPH. No task is made for the hospital team. For Northwestern pick Other Network Provider and name it (confirm with supervisor).",
    "kind": "One pick from a list",
    "steps": [
     {
@@ -5498,7 +5586,7 @@ window.DATA = {
      "screen": "left-card",
      "rect": [
       168,
-      632,
+      678,
       230,
       32
      ],
@@ -5565,30 +5653,30 @@ window.DATA = {
     {
      "screen": "tracker-1",
      "rect": [
-      556,
-      210,
-      52,
-      22
+      465,
+      263,
+      40,
+      18
      ],
      "text": "Here it is: H1 BI.",
      "kind": "field"
     },
     {
-     "screen": "tracker-2",
+     "screen": "tracker-1",
      "rect": [
-      576,
-      601,
-      590,
-      115
+      466,
+      298,
+      243,
+      152
      ],
-     "text": "Here it is: H1 BI: BI Added Date (under Completed).",
+     "text": "Here it is: H1 BI: BI Added Date.",
      "kind": "field"
     },
     {
      "screen": "left-card",
      "rect": [
       168,
-      597,
+      642,
       200,
       31
      ],
@@ -5607,8 +5695,8 @@ window.DATA = {
     "G"
    ],
    "was": "Tick: billing entered in Epic.",
-   "where": "Hospital EMR Tracker: H2 Coverage Added to Hospital EMR",
-   "how": "Enter TPL/WC Insurance Added to Hospital Date (and the attorney and own auto dates when those are verified). The task \"Add billing indicator and insurance in hospital EMR\" comes 2 minutes after the insurance is verified. (confirm with supervisor)",
+   "where": "Insurance and Verification tab: box Added to Hospital EMR",
+   "how": "Enter TPL/WC Insurance Added to Hospital Date (and the own auto date when an own auto policy is verified). A line shows once a policy of that kind is verified. No task is made: the Hospital Team Board is the work list.",
    "kind": "Same fact, one field",
    "steps": [
     {
@@ -5623,25 +5711,25 @@ window.DATA = {
      "kind": "open"
     },
     {
-     "screen": "tabs-more",
+     "screen": "overview-1",
      "rect": [
-      960,
-      150,
-      150,
-      26
+      687,
+      93,
+      188,
+      38
      ],
-     "text": "On the patient page, click More, then Hospital EMR. (On a wide screen it can be in the row itself.)",
+     "text": "On the patient page, click the Insurance and Verification tab. (On a narrow screen it can be under More.)",
      "kind": "tab"
     },
     {
-     "screen": "tracker-1",
+     "screen": "insurance-added",
      "rect": [
-      556,
-      282,
-      297,
-      280
+      466,
+      541,
+      744,
+      102
      ],
-     "text": "Here it is: H2 Coverage Added to Hospital EMR.",
+     "text": "Here it is: Added to Hospital EMR, next to the policies.",
      "kind": "field"
     }
    ]
@@ -5685,12 +5773,12 @@ window.DATA = {
     {
      "screen": "tracker-1",
      "rect": [
-      556,
-      282,
-      297,
-      280
+      717,
+      298,
+      242,
+      152
      ],
-     "text": "Here it is: H2: Patient Attorney Added to Hospital Date.",
+     "text": "Here it is: H2: Patient Attorney Added to Hospital Date shows here once the attorney is verified.",
      "kind": "field"
     }
    ]
@@ -5705,8 +5793,8 @@ window.DATA = {
    ],
    "nm": [],
    "was": "Tick: closed after 30 days with nothing found.",
-   "where": "Hospital EMR Tracker: No TPL Discovered: Close Account",
-   "how": "On the deadline (30 days from the DOS for every hospital, unless another number is typed in Deadline Settings) the hospital team gets \"Hospital processing period ended\". Click the red button, or record Reason Kept Open Past Deadline. The weekly reviews stop.",
+   "where": "Hospital EMR tab: Step 2: Close the Hospital Account (Hospital Team)",
+   "how": "The call team closes the case first (Request to Close, approved by an administrator). Then remove our billing indicator in the hospital EMR and click Close Hospital Account. The deadline (30 days from the DOS unless another number is typed in Deadline Settings) is a reminder: nothing closes by itself and no task is made.",
    "kind": "A stage or status",
    "steps": [
     {
@@ -5734,21 +5822,21 @@ window.DATA = {
     {
      "screen": "tracker-3",
      "rect": [
-      537,
-      420,
-      628,
-      262
+      466,
+      600,
+      744,
+      112
      ],
-     "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case). The call team's Confirm No TPL / No Case closes this account too.",
+     "text": "Here it is: Step 2: Close the Hospital Account. The button works once the case is closed.",
      "kind": "field"
     },
     {
      "screen": "tracker-1",
      "rect": [
-      553,
-      169,
-      170,
-      22
+      797,
+      231,
+      133,
+      16
      ],
      "text": "Here it is: The hospital deadline.",
      "kind": "field"
@@ -5756,10 +5844,10 @@ window.DATA = {
     {
      "screen": "tracker-deadline",
      "rect": [
-      546,
-      403,
-      200,
-      42
+      478,
+      455,
+      355,
+      32
      ],
      "text": "Here it is: Deadline Settings: Hospital Processing Period (Days), 30 unless you type another number.",
      "kind": "field"
@@ -5776,8 +5864,8 @@ window.DATA = {
     "I"
    ],
    "was": "Tick: the account is closed.",
-   "where": "Hospital EMR Tracker: Hospital Account Closed Date, BI Removed Date",
-   "how": "Set by the Close Account button with your name and the date; you can type why the account is closed (No TPL Discovered Note). Then take our billing indicator off in the hospital EMR and enter BI Removed Date.",
+   "where": "Hospital EMR tab: Close Hospital Account, at the bottom",
+   "how": "The button works once the case is closed. Remove our billing indicator in the hospital EMR, click Close Hospital Account, pick the BI Removed Date, add a Note if you want and click Yes, Close the Hospital Account. Your name and the date are recorded.",
    "kind": "Filled by the system",
    "steps": [
     {
@@ -5805,12 +5893,12 @@ window.DATA = {
     {
      "screen": "tracker-3",
      "rect": [
-      537,
-      420,
-      628,
-      262
+      466,
+      600,
+      744,
+      112
      ],
-     "text": "Here it is: No TPL Discovered: Close the Account. It closes the case for the call team too (stage No Case). The call team's Confirm No TPL / No Case closes this account too.",
+     "text": "Here it is: Step 2: Close the Hospital Account. The button works once the case is closed.",
      "kind": "field"
     }
    ]
@@ -5826,44 +5914,10 @@ window.DATA = {
    ],
    "nm": [],
    "was": "Tick and details: medical records and bill sent.",
-   "where": "Hospital EMR Tracker: H5, MR&B Requested Date and MR&B Sent Date. On a lien: Lien Track, + Records Request",
-   "how": "Enter the day it was asked for and the day it went out. The itemized bill and the medical notes are uploaded on the bill (Super Bill, Medical Notes) on the Lien and Collection tab.",
-   "kind": "Same fact, one field",
-   "steps": [
-    {
-     "screen": "patients-list",
-     "rect": [
-      276,
-      289,
-      142,
-      26
-     ],
-     "text": "Open ICT Patients in the left menu and click the patient's name.",
-     "kind": "open"
-    },
-    {
-     "screen": "tabs-more",
-     "rect": [
-      960,
-      150,
-      150,
-      26
-     ],
-     "text": "On the patient page, click More, then Hospital EMR. (On a wide screen it can be in the row itself.)",
-     "kind": "tab"
-    },
-    {
-     "screen": "tracker-mid",
-     "rect": [
-      866,
-      325,
-      297,
-      196
-     ],
-     "text": "Here it is: H5 Medical Records and Bill (MR&B).",
-     "kind": "field"
-    }
-   ]
+   "where": "Switched off on the Hospital EMR Tracker (H5). On a lien: Lien Track, + Records Request",
+   "how": "H5 Medical Records and Bill is off until the contract for it is there. Records asked for on a lien are recorded on that lien. The itemized bill and the medical notes are uploaded on the bill (Super Bill, Medical Notes) on the Lien and Collection tab.",
+   "kind": "Done in another place",
+   "steps": []
   },
   {
    "id": 82,
@@ -5887,28 +5941,6 @@ window.DATA = {
      ],
      "text": "Open ICT Patients in the left menu and click the patient's name.",
      "kind": "open"
-    },
-    {
-     "screen": "tabs-more",
-     "rect": [
-      960,
-      150,
-      150,
-      26
-     ],
-     "text": "On the patient page, click More, then Hospital EMR. (On a wide screen it can be in the row itself.)",
-     "kind": "tab"
-    },
-    {
-     "screen": "tracker-mid",
-     "rect": [
-      558,
-      325,
-      297,
-      196
-     ],
-     "text": "Here it is: H4 Lien: made on the Lien and Collection tab.",
-     "kind": "field"
     },
     {
      "screen": "tabs-more",
@@ -6628,12 +6660,12 @@ window.DATA = {
      "help": "Nothing reorders the list by itself. Every move is kept in the history."
     },
     {
-     "screen": "insurance-moveup",
+     "screen": "insurance-added",
      "rect": [
-      701,
-      198,
-      92,
-      32
+      576,
+      491,
+      68,
+      22
      ],
      "text": "Click Move Up on a policy to move it up.",
      "kind": "click",
@@ -6656,8 +6688,8 @@ window.DATA = {
   {
    "slug": "confirm-no-tpl-no-case",
    "title": "Confirm No TPL / No Case",
-   "about": "When there is no insurance and no case. Pick the Case Type, then the Reason.",
-   "words": "no tpl no case confirm confirmation undo reason hospital close account billing indicator",
+   "about": "When there is no insurance and no case. You send a request and an administrator approves it.",
+   "words": "no tpl no case confirm confirmation request to close approve administrator withdraw undo reason note close case",
    "steps": [
     {
      "screen": "overview-1",
@@ -6669,67 +6701,147 @@ window.DATA = {
      ],
      "text": "Overview tab, Case box: click Case Type and pick No TPL / No Case.",
      "kind": "pick",
-     "help": "A yellow box, Not closed yet, then shows under it with a Reason list. Pick the Reason (No Case, No Response, TPL Case: No Coverage or Patient at Fault: No MedPay) and the patient is closed at once: no button, no question. Picking only the Case Type does not close the patient. (The yellow box is not in this picture because this patient is not set to No TPL / No Case.)"
+     "help": "Picking the Case Type does not close the patient."
     },
     {
-     "screen": "overview-1",
+     "screen": "overview-notclosed",
      "rect": [
-      687,
-      93,
-      188,
-      38
+      492,
+      470,
+      94,
+      22
      ],
-     "text": "Click the Insurance and Verification tab.",
-     "kind": "tab",
-     "help": "If it is not in the row of tabs, click More, then Insurance and Verification."
-    },
-    {
-     "screen": "insurance-notpl",
-     "rect": [
-      552,
-      405,
-      156,
-      26
-     ],
-     "text": "Or click the red button Confirm No TPL / No Case at the bottom of the Insurance and Verification tab. A question opens; nothing is saved yet.",
+     "text": "In the yellow box Not closed yet, click Request to Close.",
      "kind": "click",
-     "help": "One step closes both sides: the case for the call team and the hospital account. The hospital team has the same kind of box on the Hospital EMR tab, No TPL Discovered: Close the Account, and it also closes both sides. So either team can close, and the other team has nothing left to close."
+     "help": "The picture is an administrator's screen, where the button says Close This Patient. The same request is at the bottom of the Insurance and Verification tab."
     },
     {
      "screen": "insurance-notpl-reason",
      "rect": [
-      567,
-      543,
-      558,
-      124
+      682,
+      608,
+      478,
+      104
      ],
-     "text": "Pick the Reason: No Case, No Response, TPL Case: No Coverage or Patient at Fault: No MedPay.",
+     "text": "Pick the Reason.",
      "kind": "pick",
      "help": ""
     },
     {
      "screen": "insurance-notpl-form",
      "rect": [
-      567,
-      627,
-      178,
-      25
+      682,
+      615,
+      478,
+      55
      ],
-     "text": "Add a note if you like (Note is optional). Click Yes, Confirm No TPL / No Case. Cancel closes the question and saves nothing.",
-     "kind": "save",
-     "help": "Today's date and your name are recorded. The patient moves to the stage No Case, so the Overview and the call tasks stop asking for a call, and the engagement steps are replaced by one line, Engagement: Closed. The hospital account is closed in the same step (released to the hospital, the weekly reviews stop); the hospital team gets one task, Remove billing indicator, until BI Removed Date is entered. The Case Type is then locked."
+     "text": "Write a Note. Your request needs one.",
+     "kind": "type",
+     "help": "On the administrator's screen in this picture the Note is optional."
     },
     {
-     "screen": "insurance-notpl",
+     "screen": "insurance-notpl-form",
      "rect": [
-      537,
-      264,
-      628,
-      182
+      682,
+      677,
+      100,
+      22
      ],
-     "text": "To undo it, click Undo Confirmation in this box at the bottom of the Insurance and Verification tab, then Yes, Undo the Confirmation.",
+     "text": "Click Send Request to Close. Nothing is closed yet.",
+     "kind": "save",
+     "help": "On the administrator's screen in this picture the button says Yes, Close the Case. Harvey Yang or Kayla Liu approves or declines. Changed your mind? Click Withdraw Request."
+    },
+    {
+     "screen": "overview-closed",
+     "rect": [
+      480,
+      405,
+      99,
+      23
+     ],
+     "text": "After approval the case is closed. To reverse it, click Undo Confirmation.",
      "kind": "look",
-     "help": "Use it if it was a mistake or a payer was found after all. The case is open again (Connected if the patient was reached, Attempted if not), the engagement steps come back, the hospital account is reopened and the Case Type can be changed. If the hospital team closed the case, the box shows Closed with no button: Reopen Account on the Hospital EMR tab opens it again. (The button shows only once No TPL / No Case is confirmed, so it is not in this picture.)"
+     "help": "Then click Yes, Undo the Confirmation. Call tasks that the close withdrew do not come back."
+    },
+    {
+     "screen": "tracker-3",
+     "rect": [
+      466,
+      600,
+      744,
+      112
+     ],
+     "text": "The hospital account stays open. The hospital team closes it next.",
+     "kind": "look",
+     "help": ""
+    }
+   ]
+  },
+  {
+   "slug": "close-hospital-account",
+   "title": "Close the hospital account",
+   "about": "Step 2, for the hospital team. It works after the case is closed.",
+   "words": "close hospital account step 2 bi removed date billing indicator release reopen no tpl hospital team board",
+   "steps": [
+    {
+     "screen": "tabs-more",
+     "rect": [
+      960,
+      150,
+      150,
+      26
+     ],
+     "text": "Click More, then Hospital EMR.",
+     "kind": "tab",
+     "help": "If Hospital EMR is already in the row of tabs, just click it."
+    },
+    {
+     "screen": "tracker-3",
+     "rect": [
+      466,
+      374,
+      744,
+      38
+     ],
+     "text": "The red box says the case is closed. Remove our billing indicator in the hospital EMR.",
+     "kind": "look",
+     "help": "These patients are in the first column of the Hospital Team Board, Close Hospital Account."
+    },
+    {
+     "screen": "tracker-3",
+     "rect": [
+      478,
+      677,
+      116,
+      22
+     ],
+     "text": "At the bottom, click Close Hospital Account.",
+     "kind": "click",
+     "help": "The button is grey until the call team's request is approved."
+    },
+    {
+     "screen": "tracker-close",
+     "rect": [
+      636,
+      566,
+      276,
+      26
+     ],
+     "text": "Pick the BI Removed Date.",
+     "kind": "field",
+     "help": "If the indicator was never on the account, pick the day you checked."
+    },
+    {
+     "screen": "tracker-close",
+     "rect": [
+      636,
+      667,
+      150,
+      22
+     ],
+     "text": "Add a Note if you want. Click Yes, Close the Hospital Account.",
+     "kind": "save",
+     "help": "No approval is needed. Closed by mistake? Click Reopen Hospital Account."
     }
    ]
   },
@@ -6930,14 +7042,26 @@ window.DATA = {
     {
      "screen": "attorney-rejected",
      "rect": [
-      488,
-      702,
-      136,
+      491,
+      598,
+      37,
       22
      ],
-     "text": "The firm takes the case after all: on the rejected firm, click Firm Took the Case After All.",
+     "text": "The firm takes the case after all: on the rejected firm, click Edit.",
      "kind": "click",
-     "help": "It goes back under Referred To: Pending Sign-up with its referral date, and the earlier rejection stays visible as Rejected Before. When the patient signs, click Patient Signed on it."
+     "help": ""
+    },
+    {
+     "screen": "attorney-rejected-edit",
+     "rect": [
+      492,
+      459,
+      684,
+      24
+     ],
+     "text": "Set Rejection to Firm Took the Case After All. Then click Save Attorney.",
+     "kind": "pick",
+     "help": "The firm goes back under Referred To: Pending Sign-up. When the patient signs, click Patient Signed."
     }
    ]
   },
@@ -7011,18 +7135,6 @@ window.DATA = {
      "screen": "log-call",
      "rect": [
       927,
-      579,
-      380,
-      26
-     ],
-     "text": "To call back later, tick Create a To-do task to follow up and pick the day and time.",
-     "kind": "click",
-     "help": "The time shows as Callback Time on the Overview tab, under Last Contact. You can also set it there directly."
-    },
-    {
-     "screen": "log-call",
-     "rect": [
-      927,
       626,
       82,
       32
@@ -7030,6 +7142,18 @@ window.DATA = {
      "text": "Click Log call.",
      "kind": "save",
      "help": "Within a few seconds the Call Team box on the Overview tab shows the call."
+    },
+    {
+     "screen": "overview-callback",
+     "rect": [
+      979,
+      395,
+      212,
+      82
+     ],
+     "text": "HubSpot then sets the next Callback Time. Patient asked for another day? Set it here.",
+     "kind": "look",
+     "help": "Not reached: the next working day. Spoke with the patient and not completed: 2 working days later. A time you set for a later day stays. Weekends and holidays are skipped."
     }
    ]
   },
@@ -7114,50 +7238,86 @@ window.DATA = {
     {
      "screen": "tracker-1",
      "rect": [
-      557,
-      210,
-      508,
-      22
+      465,
+      263,
+      164,
+      18
      ],
-     "text": "The Hospital EMR Tracker has one chip for each step, H1 to H7.",
+     "text": "The Hospital EMR Tracker has one chip for each step: H1, H2 and H3.",
      "kind": "look",
      "help": ""
     },
     {
-     "screen": "tracker-2",
+     "screen": "tracker-1",
      "rect": [
-      576,
-      601,
-      590,
-      115
+      478,
+      335,
+      150,
+      32
      ],
-     "text": "H1 BI (Billing Indicator): enter BI Added Date, the day the billing indicator was added in the hospital EMR.",
+     "text": "H1 BI: enter BI Added Date, the day you added the billing indicator in the hospital EMR.",
      "kind": "field",
-     "help": "When H1 is done it folds into Completed (1): H1. Click that line to open it."
+     "help": ""
+    },
+    {
+     "screen": "overview-1",
+     "rect": [
+      687,
+      93,
+      188,
+      38
+     ],
+     "text": "Click the Insurance and Verification tab.",
+     "kind": "tab",
+     "help": "If it is not in the row of tabs, click More, then Insurance and Verification."
+    },
+    {
+     "screen": "insurance-added",
+     "rect": [
+      478,
+      599,
+      180,
+      30
+     ],
+     "text": "Box Added to Hospital EMR: click TPL/WC Insurance Added to Hospital Date and pick the day.",
+     "kind": "field",
+     "help": "Own Auto has its own date here. A line shows only when a policy of that kind is verified."
+    },
+    {
+     "screen": "tabs-more",
+     "rect": [
+      960,
+      150,
+      150,
+      26
+     ],
+     "text": "Click More, then Hospital EMR.",
+     "kind": "tab",
+     "help": "If Hospital EMR is already in the row of tabs, just click it."
     },
     {
      "screen": "tracker-1",
      "rect": [
-      574,
-      389,
-      270,
-      40
+      717,
+      298,
+      242,
+      152
      ],
-     "text": "H2 Coverage Added to Hospital EMR: click TPL/WC Insurance Added to Hospital Date and pick the day.",
+     "text": "Attorney: once verified, enter Patient Attorney Added to Hospital Date here in H2.",
      "kind": "field",
-     "help": "It saves by itself. The date is the tick."
+     "help": "The date is not in this picture because this patient has no verified attorney."
     },
     {
-     "screen": "tracker-mid",
+     "screen": "tracker-1",
      "rect": [
-      574,
-      199,
-      270,
-      40
+      980,
+      391,
+      66,
+      18
      ],
-     "text": "When the patient attorney is verified, enter Patient Attorney Added to Hospital Date the same way.",
-     "kind": "field",
-     "help": "Patient Own Auto Insurance Added to Hospital Date is for a verified own auto policy."
+     "text": "H3: look at the account once a week, then click Check Off.",
+     "kind": "click",
+     "help": ""
     }
    ]
   },
@@ -7354,22 +7514,22 @@ window.DATA = {
     {
      "screen": "tracker-deadline",
      "rect": [
-      538,
-      325,
-      130,
-      26
+      466,
+      393,
+      105,
+      18
      ],
-     "text": "On the Hospital EMR Tracker, scroll down and open Deadline Settings.",
+     "text": "On the Hospital EMR Tracker, open Deadline Settings.",
      "kind": "click",
      "help": ""
     },
     {
      "screen": "tracker-deadline",
      "rect": [
-      546,
-      403,
-      200,
-      42
+      478,
+      455,
+      355,
+      32
      ],
      "text": "Click Hospital Processing Period (Days) and type the number of days. Click out of the box to save.",
      "kind": "type",
@@ -7378,14 +7538,14 @@ window.DATA = {
     {
      "screen": "tracker-deadline",
      "rect": [
-      546,
-      354,
-      210,
-      40
+      478,
+      416,
+      160,
+      30
      ],
      "text": "The Hospital Processing Deadline moves with it: the Date of Service plus the days.",
      "kind": "look",
-     "help": "The task 7 days before the deadline and the deadline-day flag follow the new date."
+     "help": "The deadline is a reminder. No task is made for it."
     }
    ]
   },
@@ -7596,6 +7756,18 @@ window.DATA = {
    "title": "Overview tab: Liens and Care, Medical Follow-up"
   },
   {
+   "id": "overview-callback",
+   "title": "Overview tab: Callback Time and Quick Callback, under Last Contact"
+  },
+  {
+   "id": "overview-notclosed",
+   "title": "Overview tab: Case Type No TPL / No Case, Not closed yet"
+  },
+  {
+   "id": "overview-closed",
+   "title": "Overview tab: a closed case, Undo Confirmation"
+  },
+  {
    "id": "whats-left",
    "title": "Engagement Steps: What's Left"
   },
@@ -7636,20 +7808,20 @@ window.DATA = {
    "title": "Same Incident: linked patients"
   },
   {
+   "id": "ed-other-visits",
+   "title": "Hospital EMR tab: ED Visit, Other ER / Hospital Visits"
+  },
+  {
    "id": "tracker-1",
-   "title": "Hospital EMR tab: Hospital EMR Tracker, H2 and H3"
-  },
-  {
-   "id": "tracker-mid",
-   "title": "Hospital EMR Tracker: H2 dates, H4, H5, H6, H7"
-  },
-  {
-   "id": "tracker-2",
-   "title": "Hospital EMR Tracker: Completed (1): H1, BI Added Date"
+   "title": "Hospital EMR Tracker: H1, H2, H3 and the Step 2 box"
   },
   {
    "id": "tracker-3",
-   "title": "Hospital EMR Tracker: closing the account"
+   "title": "Hospital EMR Tracker: the case is closed, Close Hospital Account"
+  },
+  {
+   "id": "tracker-close",
+   "title": "Hospital EMR Tracker: Close the hospital account?"
   },
   {
    "id": "tracker-deadline",
@@ -7696,8 +7868,8 @@ window.DATA = {
    "title": "Payer Order: the second policy"
   },
   {
-   "id": "insurance-moveup",
-   "title": "Payer Order: Move Up"
+   "id": "insurance-added",
+   "title": "Insurance tab: Added to Hospital EMR"
   },
   {
    "id": "insurance-moved",
@@ -7717,15 +7889,15 @@ window.DATA = {
   },
   {
    "id": "insurance-notpl",
-   "title": "Insurance tab: No TPL / No Case Confirmation"
+   "title": "Insurance tab: Step 1: Close the Case"
   },
   {
    "id": "insurance-notpl-form",
-   "title": "Insurance tab: Confirm No TPL / No Case"
+   "title": "Insurance tab: Close the case as No TPL / No Case?"
   },
   {
    "id": "insurance-notpl-reason",
-   "title": "Confirm No TPL / No Case: the Reason list"
+   "title": "Close the case: the Reason list"
   },
   {
    "id": "attorney-top",
@@ -7746,6 +7918,10 @@ window.DATA = {
   {
    "id": "attorney-rejected",
    "title": "Attorneys card: a firm that rejected the patient"
+  },
+  {
+   "id": "attorney-rejected-edit",
+   "title": "Attorneys card: Edit a rejected firm, the Rejection list"
   },
   {
    "id": "attorney-current",
