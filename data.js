@@ -6849,7 +6849,7 @@ window.DATA = {
    "slug": "attorney",
    "title": "Set Attorney Status, add the attorney and verify",
    "about": "All on the Patient Attorney tab.",
-   "words": "attorney status own attorney referred declined wants referral undecided add attorney law firm verify representing add new verification follow-up reminder 24 hours 48 hours task",
+   "words": "attorney status own attorney referred declined wants referral undecided add attorney law firm verify representing add new verification follow-up reminder 24 hours 48 hours notification bell follow-up due",
    "steps": [
     {
      "screen": "overview-1",
@@ -6945,7 +6945,7 @@ window.DATA = {
      ],
      "text": "Click Save Attorney.",
      "kind": "save",
-     "help": "A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it, set to In 48 Hours: you get a task 48 hours later to ask the firm whether it reached the patient. Change it to In 24 Hours or No Reminder there. It saves itself and completes itself when you click Patient Signed or Firm Rejected the Patient."
+     "help": "A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it, set to In 48 Hours: 48 hours later you get a notification (the bell) to ask the firm whether it reached the patient, the firm shows Follow-Up Due and Next Step on the Overview says so. Change it to In 24 Hours or No Reminder there. It saves itself and is answered when you click Patient Signed or Firm Rejected the Patient. No task is made."
     },
     {
      "screen": "attorney-current",
