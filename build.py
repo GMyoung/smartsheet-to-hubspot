@@ -376,7 +376,7 @@ TASKS = [
      ]},
     {'slug': 'attorney', 'title': 'Set Attorney Status, add the attorney and verify',
      'about': 'All on the Patient Attorney tab.',
-     'words': 'attorney status own attorney referred declined wants referral undecided add attorney law firm verify representing add new verification follow-up reminder 24 hours 48 hours task',
+     'words': 'attorney status own attorney referred declined wants referral undecided add attorney law firm verify representing add new verification follow-up reminder 24 hours 48 hours notification bell follow-up due',
      'steps': [
          ATTORNEY_TAB,
          ('attorney-top', [476, 230, 219, 45], 'Click Attorney Status.', 'click'),
@@ -389,7 +389,7 @@ TASKS = [
           'A law firm that is not in the list becomes a Company when you save.'),
          ('attorney-form', [477, 376, 401, 45], 'Add the Phone, and the Fax or Email if you have them.', 'type'),
          ('attorney-form', [477, 658, 96, 30], 'Click Save Attorney.', 'save',
-          'A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it, set to In 48 Hours: you get a task 48 hours later to ask the firm whether it reached the patient. Change it to In 24 Hours or No Reminder there. It saves itself and completes itself when you click Patient Signed or Firm Rejected the Patient.'),
+          'A firm you referred the patient to (Role: Referred To, Pending Sign-up) then shows Follow-Up Reminder under it, set to In 48 Hours: 48 hours later you get a notification (the bell) to ask the firm whether it reached the patient, the firm shows Follow-Up Due and Next Step on the Overview says so. Change it to In 24 Hours or No Reminder there. It saves itself and is answered when you click Patient Signed or Firm Rejected the Patient. No task is made.'),
          ('attorney-current', [488, 693, 114, 27], 'After you call the law office, click Add New Verification on the attorney.', 'click'),
          ('attorney-verify-method', [573, 470, 570, 142], 'Pick the Verification Method: Phone, Email, Written Confirmation or Other.', 'pick'),
          ('attorney-verify-result', [573, 528, 570, 112], 'Pick the Result: Representing, Not Representing or Attempt to Verify Failed (Wrong Info).', 'pick',
